@@ -1,0 +1,32 @@
+
+> @dashboard/api@1.0.0 dev
+> tsx watch src/index.ts
+
+[1G[0K/Users/stishenko/dev/jappware/dashboard-ui/packages/data-layer/src/cube/cube.config.ts:8
+  schemaPath: path.join(__dirname, '../../model'),
+                        ^
+
+
+ReferenceError: __dirname is not defined in ES module scope
+    at <anonymous> (/Users/stishenko/dev/jappware/dashboard-ui/packages/data-layer/src/cube/cube.config.ts:8:25)
+[90m    at ModuleJob.run (node:internal/modules/esm/module_job:274:25)[39m
+[90m    at async onImport.tracePromise.__proto__ (node:internal/modules/esm/loader:644:26)[39m
+[90m    at async asyncRunEntryPointWithESMLoader (node:internal/modules/run_main:117:5)[39m
+
+Node.js v22.16.0
+[90m2:00:41 PM[39m [96m[tsx][39m [95mchange[39m in [92m./../data-layer/src/cube/cube.config.ts[39m [33mRerunning...[39m
+c✓ PostgreSQL connection pool initialized
+╔════════════════════════════════════════════════╗
+║   Dashboard Platform API Server               ║
+╚════════════════════════════════════════════════╝
+✓ Server running on http://localhost:3000
+✓ Environment: development
+✓ CORS Origins: http://localhost:5173
+
+Available endpoints:
+  GET  /health              - Health check
+  POST /api/auth/login      - User login
+  POST /api/embed/token     - Generate embed token
+  GET  /api/dashboards      - List dashboards
+  GET  /api/dashboards/:id  - Get dashboard
+

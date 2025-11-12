@@ -1,0 +1,124 @@
+> vite
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+[1;1H[0J
+  [32m[1mVITE[22m v7.1.12[39m  [2mready in [0m[1m198[22m[2m[0m ms[22m
+
+  [32m➜[39m  [1mLocal[22m:   [36mhttp://localhost:[1m5174[22m/[39m
+[2m  [32m➜[39m  [1mNetwork[22m[2m: use [22m[1m--host[22m[2m to expose[22m
+[2m[32m  ➜[39m[22m[2m  press [22m[1mh + enter[22m[2m to show help[22m
+[2m11:57:55 AM[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m Pre-transform error: [postcss] ENOENT: no such file or directory, open '/Users/stishenko/dev/jappware/dashboard-ui/packages/dashboard-builder/src/src/styles/globals.css'
+  Plugin: [35mvite:css[39m
+  File: [36m/Users/stishenko/dev/jappware/dashboard-ui/packages/embed-sdk/src/embed.css[39m:undefined:NaN
+[2m11:57:55 AM[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m Pre-transform error: Failed to resolve import "@dashboard/dashboard-builder" from "src/components/EmbedViewer.tsx". Does the file exist?
+  Plugin: [35mvite:import-analysis[39m
+  File: [36m/Users/stishenko/dev/jappware/dashboard-ui/packages/embed-sdk/src/components/EmbedViewer.tsx[39m:2:32
+[33m  17 |  var _s = $RefreshSig$(), _s2 = $RefreshSig$();
+  18 |  import { useEffect, useState, useCallback } from "react";
+  19 |  import { DashboardCanvas } from "@dashboard/dashboard-builder";
+     |                                   ^
+  20 |  import { getJWTService } from "../security/jwt.service";
+  21 |  export const EmbedViewer = ({[39m
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+[1;1H[0J[2m11:57:56 AM[22m [31m[1m[vite][22m[39m [31mInternal server error: Failed to resolve import "@dashboard/dashboard-builder" from "src/components/EmbedViewer.tsx". Does the file exist?[39m
+  Plugin: [35mvite:import-analysis[39m
+  File: [36m/Users/stishenko/dev/jappware/dashboard-ui/packages/embed-sdk/src/components/EmbedViewer.tsx[39m:2:32
+[33m  17 |  var _s = $RefreshSig$(), _s2 = $RefreshSig$();
+  18 |  import { useEffect, useState, useCallback } from "react";
+  19 |  import { DashboardCanvas } from "@dashboard/dashboard-builder";
+     |                                   ^
+  20 |  import { getJWTService } from "../security/jwt.service";
+  21 |  export const EmbedViewer = ({[39m
+      at TransformPluginContext._formatLog (file:///Users/stishenko/dev/jappware/dashboard-ui/node_modules/vite/dist/node/chunks/config.js:31106:43)
+      at TransformPluginContext.error (file:///Users/stishenko/dev/jappware/dashboard-ui/node_modules/vite/dist/node/chunks/config.js:31103:14)
+      at normalizeUrl (file:///Users/stishenko/dev/jappware/dashboard-ui/node_modules/vite/dist/node/chunks/config.js:29590:18)
+      at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+      at async file:///Users/stishenko/dev/jappware/dashboard-ui/node_modules/vite/dist/node/chunks/config.js:29648:32
+      at async Promise.all (index 4)
+      at async TransformPluginContext.transform (file:///Users/stishenko/dev/jappware/dashboard-ui/node_modules/vite/dist/node/chunks/config.js:29616:4)
+      at async EnvironmentPluginContainer.transform (file:///Users/stishenko/dev/jappware/dashboard-ui/node_modules/vite/dist/node/chunks/config.js:30905:14)
+      at async loadAndTransform (file:///Users/stishenko/dev/jappware/dashboard-ui/node_modules/vite/dist/node/chunks/config.js:26043:26)
+      at async viteTransformMiddleware (file:///Users/stishenko/dev/jappware/dashboard-ui/node_modules/vite/dist/node/chunks/config.js:27118:20)
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+[1;1H[0J[2m11:57:56 AM[22m [31m[1m[vite][22m[39m [31mInternal server error: [postcss] ENOENT: no such file or directory, open '/Users/stishenko/dev/jappware/dashboard-ui/packages/dashboard-builder/src/src/styles/globals.css'[39m
+  Plugin: [35mvite:css[39m
+  File: [36m/Users/stishenko/dev/jappware/dashboard-ui/packages/embed-sdk/src/embed.css[39m:undefined:NaN
+      at async open (node:internal/fs/promises:633:25)
+      at async Object.readFile (node:internal/fs/promises:1237:14)
+      at async Object.load (file:///Users/stishenko/dev/jappware/dashboard-ui/node_modules/vite/dist/node/chunks/config.js:31998:19)
+      at async loadImportContent (file:///Users/stishenko/dev/jappware/dashboard-ui/node_modules/vite/dist/node/chunks/postcss-import.js:401:19)
+      at async Promise.all (index 0)
+      at async resolveImportId (file:///Users/stishenko/dev/jappware/dashboard-ui/node_modules/vite/dist/node/chunks/postcss-import.js:387:20)
+      at async parseStyles$1 (file:///Users/stishenko/dev/jappware/dashboard-ui/node_modules/vite/dist/node/chunks/postcss-import.js:340:4)
+      at async Object.Once (file:///Users/stishenko/dev/jappware/dashboard-ui/node_modules/vite/dist/node/chunks/postcss-import.js:465:20)
+      at async LazyResult.runAsync (/Users/stishenko/dev/jappware/dashboard-ui/node_modules/postcss/lib/lazy-result.js:293:11)
+      at async runPostCSS (file:///Users/stishenko/dev/jappware/dashboard-ui/node_modules/vite/dist/node/chunks/config.js:32052:19)
+      at async compilePostCSS (file:///Users/stishenko/dev/jappware/dashboard-ui/node_modules/vite/dist/node/chunks/config.js:32036:6)
+      at async compileCSS (file:///Users/stishenko/dev/jappware/dashboard-ui/node_modules/vite/dist/node/chunks/config.js:31966:26)
+      at async TransformPluginContext.handler (file:///Users/stishenko/dev/jappware/dashboard-ui/node_modules/vite/dist/node/chunks/config.js:31499:54)
+      at async EnvironmentPluginContainer.transform (file:///Users/stishenko/dev/jappware/dashboard-ui/node_modules/vite/dist/node/chunks/config.js:30905:14)
+      at async loadAndTransform (file:///Users/stishenko/dev/jappware/dashboard-ui/node_modules/vite/dist/node/chunks/config.js:26043:26)
+      at async viteTransformMiddleware (file:///Users/stishenko/dev/jappware/dashboard-ui/node_modules/vite/dist/node/chunks/config.js:27118:20)

@@ -1,0 +1,56 @@
+[
+  {
+    "id": "1762135221333-psbyh5mru",
+    "type": "chart",
+    "query": {
+      "cube": "assets",
+      "baseQuery": "SELECT * FROM vulnerabilities",
+      "parameters": [],
+      "organizationField": "organization_id",
+      "requiredAttributes": []
+    },
+    "title": "New Bubble Chart",
+    "filters": [],
+    "dataSource": {
+      "id": "default",
+      "name": "Default Data Source",
+      "type": "clickhouse",
+      "connection": {}
+    },
+    "interactions": [],
+    "visualization": {
+      "type": "d3",
+      "mapping": {
+        "xAxis": "assets.organization_id",
+        "yAxis": [
+          "assets.count"
+        ],
+        "series": "",
+        "metrics": [],
+        "category": "",
+        "dimensions": []
+      },
+      "options": {
+        "showGrid": true,
+        "maxRadius": 40,
+        "minRadius": 5,
+        "enableZoom": true,
+        "showLabels": true,
+        "showLegend": true
+      },
+      "styling": {
+        "colors": [
+          "#3b82f6",
+          "#8b5cf6",
+          "#ec4899",
+          "#f59e0b",
+          "#10b981",
+          "#06b6d4"
+        ],
+        "fontSize": 12
+      },
+      "chartType": "bubble"
+    },
+    "refreshInterval": 100
+  }
+]

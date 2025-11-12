@@ -1,0 +1,2258 @@
+{
+  "version": "6.0",
+  "nxVersion": "22.0.1",
+  "pathMappings": {
+    "@dashboard/core": [
+      "./packages/core/src"
+    ],
+    "@dashboard/core/*": [
+      "./packages/core/src/*"
+    ],
+    "@dashboard/data-layer": [
+      "./packages/data-layer/src"
+    ],
+    "@dashboard/data-layer/*": [
+      "./packages/data-layer/src/*"
+    ],
+    "@dashboard/dashboard-builder": [
+      "./packages/dashboard-builder/src"
+    ],
+    "@dashboard/dashboard-builder/*": [
+      "./packages/dashboard-builder/src/*"
+    ],
+    "@dashboard/embed-sdk": [
+      "./packages/embed-sdk/src"
+    ],
+    "@dashboard/embed-sdk/*": [
+      "./packages/embed-sdk/src/*"
+    ],
+    "@dashboard/api": [
+      "./packages/api/src"
+    ],
+    "@dashboard/api/*": [
+      "./packages/api/src/*"
+    ]
+  },
+  "nxJsonPlugins": [
+    {
+      "name": "@nx/vite/plugin",
+      "options": {
+        "buildTargetName": "build",
+        "testTargetName": "test",
+        "serveTargetName": "dev",
+        "previewTargetName": "preview"
+      }
+    }
+  ],
+  "fileMap": {
+    "projectFileMap": {
+      "@dashboard/core": [
+        {
+          "file": "packages/core/Claude.md",
+          "hash": "4145362690718067677"
+        },
+        {
+          "file": "packages/core/package.json",
+          "hash": "9442449818242991922",
+          "deps": [
+            "npm:typescript"
+          ]
+        },
+        {
+          "file": "packages/core/src/constants/index.ts",
+          "hash": "11080142654998006322"
+        },
+        {
+          "file": "packages/core/src/index.ts",
+          "hash": "6561230971012400699"
+        },
+        {
+          "file": "packages/core/src/types/dashboard.types.ts",
+          "hash": "5117215573476149671"
+        },
+        {
+          "file": "packages/core/src/types/index.ts",
+          "hash": "5477440872902678020"
+        },
+        {
+          "file": "packages/core/src/types/query.types.ts",
+          "hash": "12378565621489329708"
+        },
+        {
+          "file": "packages/core/src/types/security.types.ts",
+          "hash": "12043467483825961069"
+        },
+        {
+          "file": "packages/core/src/utils/id.utils.ts",
+          "hash": "14497858156139273511"
+        },
+        {
+          "file": "packages/core/src/utils/validation.utils.ts",
+          "hash": "12032517826929551566"
+        },
+        {
+          "file": "packages/core/tsconfig.json",
+          "hash": "6190946419689120359"
+        }
+      ],
+      "@dashboard/dashboard-builder": [
+        {
+          "file": "packages/dashboard-builder/ADDING_WIDGETS.md",
+          "hash": "16057486834507829041"
+        },
+        {
+          "file": "packages/dashboard-builder/AGENTS.md",
+          "hash": "283595887493057998"
+        },
+        {
+          "file": "packages/dashboard-builder/ARCHITECTURE.md",
+          "hash": "199690907153906992"
+        },
+        {
+          "file": "packages/dashboard-builder/Claude.md",
+          "hash": "14342192303010618657"
+        },
+        {
+          "file": "packages/dashboard-builder/IMPLEMENTATION_COMPLETE.md",
+          "hash": "5039442285335766253"
+        },
+        {
+          "file": "packages/dashboard-builder/METABASE_API_INTEGRATION.md",
+          "hash": "7406664296904958304"
+        },
+        {
+          "file": "packages/dashboard-builder/METABASE_AUTHENTICATION.md",
+          "hash": "10852273845552477451"
+        },
+        {
+          "file": "packages/dashboard-builder/METABASE_DEPLOYMENT_ARCHITECTURE.md",
+          "hash": "16012298348950138308"
+        },
+        {
+          "file": "packages/dashboard-builder/METABASE_EMBEDDING_GUIDE.md",
+          "hash": "7279639761358386268"
+        },
+        {
+          "file": "packages/dashboard-builder/METABASE_MIGRATION_STRATEGY.md",
+          "hash": "15253398719637983913"
+        },
+        {
+          "file": "packages/dashboard-builder/METABASE_POC_OVERVIEW.md",
+          "hash": "16018051153410580191"
+        },
+        {
+          "file": "packages/dashboard-builder/METABASE_SEMANTIC_LAYER.md",
+          "hash": "12272637414560625461"
+        },
+        {
+          "file": "packages/dashboard-builder/NEW_ARCHITECTURE_SUMMARY.md",
+          "hash": "3567879879817977625"
+        },
+        {
+          "file": "packages/dashboard-builder/PRODUCTION_DEPLOYMENT.md",
+          "hash": "10943074067772904393"
+        },
+        {
+          "file": "packages/dashboard-builder/USAGE_EXAMPLES.md",
+          "hash": "10037362052406556126"
+        },
+        {
+          "file": "packages/dashboard-builder/WIDGET_CONFIG_REDESIGN.md",
+          "hash": "6313190739619902535"
+        },
+        {
+          "file": "packages/dashboard-builder/index.html",
+          "hash": "18372431808692398214"
+        },
+        {
+          "file": "packages/dashboard-builder/package.json",
+          "hash": "3066672862817310736",
+          "deps": [
+            "npm:@types/react",
+            "npm:@types/react-dom",
+            "npm:@types/react-grid-layout",
+            "npm:@vitejs/plugin-react",
+            "npm:autoprefixer",
+            "npm:postcss",
+            "npm:tailwindcss",
+            "npm:typescript",
+            "npm:vite",
+            "@dashboard/core",
+            "npm:@dnd-kit/core",
+            "npm:@dnd-kit/sortable",
+            "npm:@dnd-kit/utilities",
+            "npm:@hookform/resolvers",
+            "npm:@monaco-editor/react",
+            "npm:@tanstack/react-table",
+            "npm:@types/d3",
+            "npm:clsx",
+            "npm:d3",
+            "npm:echarts",
+            "npm:echarts-for-react",
+            "npm:react",
+            "npm:react-colorful",
+            "npm:react-dom",
+            "npm:react-grid-layout",
+            "npm:react-hook-form",
+            "npm:tailwind-merge",
+            "npm:zod",
+            "npm:zustand"
+          ]
+        },
+        {
+          "file": "packages/dashboard-builder/postcss.config.js",
+          "hash": "1121830044826443979"
+        },
+        {
+          "file": "packages/dashboard-builder/public/vite.svg",
+          "hash": "16046085400642193116"
+        },
+        {
+          "file": "packages/dashboard-builder/src/App.css",
+          "hash": "7318676873640122082"
+        },
+        {
+          "file": "packages/dashboard-builder/src/App.tsx",
+          "hash": "5229536884424163013",
+          "deps": [
+            "npm:react",
+            "@dashboard/core"
+          ]
+        },
+        {
+          "file": "packages/dashboard-builder/src/adapters/ChartAdapter.ts",
+          "hash": "7684302131732979654",
+          "deps": [
+            "@dashboard/core"
+          ]
+        },
+        {
+          "file": "packages/dashboard-builder/src/adapters/EChartsAdapter.ts",
+          "hash": "13929225397131212560",
+          "deps": [
+            "npm:echarts",
+            "@dashboard/core"
+          ]
+        },
+        {
+          "file": "packages/dashboard-builder/src/adapters/charts/BarChartAdapter.ts",
+          "hash": "1901689486525084721",
+          "deps": [
+            "npm:echarts",
+            "@dashboard/core"
+          ]
+        },
+        {
+          "file": "packages/dashboard-builder/src/adapters/charts/BaseChartAdapter.ts",
+          "hash": "6055786321188964863",
+          "deps": [
+            "npm:echarts",
+            "@dashboard/core"
+          ]
+        },
+        {
+          "file": "packages/dashboard-builder/src/adapters/charts/D3BarChartAdapter.ts",
+          "hash": "18104931098619499853",
+          "deps": [
+            "@dashboard/core",
+            "npm:d3"
+          ]
+        },
+        {
+          "file": "packages/dashboard-builder/src/adapters/charts/D3BubbleChartAdapter.ts",
+          "hash": "12815346755844208862",
+          "deps": [
+            "@dashboard/core",
+            "npm:d3"
+          ]
+        },
+        {
+          "file": "packages/dashboard-builder/src/adapters/charts/D3SunburstAdapter.ts",
+          "hash": "13596123590492420517",
+          "deps": [
+            "@dashboard/core",
+            "npm:d3"
+          ]
+        },
+        {
+          "file": "packages/dashboard-builder/src/adapters/charts/GaugeAdapter.ts",
+          "hash": "762238329378214065",
+          "deps": [
+            "npm:echarts",
+            "@dashboard/core"
+          ]
+        },
+        {
+          "file": "packages/dashboard-builder/src/adapters/charts/HeatmapAdapter.ts",
+          "hash": "12160604312426972722",
+          "deps": [
+            "npm:echarts",
+            "@dashboard/core"
+          ]
+        },
+        {
+          "file": "packages/dashboard-builder/src/adapters/charts/LineChartAdapter.ts",
+          "hash": "11785024199704526942",
+          "deps": [
+            "npm:echarts",
+            "@dashboard/core"
+          ]
+        },
+        {
+          "file": "packages/dashboard-builder/src/adapters/charts/PieChartAdapter.ts",
+          "hash": "1111786817552032424",
+          "deps": [
+            "npm:echarts",
+            "@dashboard/core"
+          ]
+        },
+        {
+          "file": "packages/dashboard-builder/src/adapters/charts/ScatterChartAdapter.ts",
+          "hash": "7683862522650199495",
+          "deps": [
+            "npm:echarts",
+            "@dashboard/core"
+          ]
+        },
+        {
+          "file": "packages/dashboard-builder/src/adapters/charts/index.ts",
+          "hash": "13847768447010462757"
+        },
+        {
+          "file": "packages/dashboard-builder/src/assets/react.svg",
+          "hash": "16069471864800376455"
+        },
+        {
+          "file": "packages/dashboard-builder/src/components/canvas/DashboardCanvas.tsx",
+          "hash": "8129505123423923853",
+          "deps": [
+            "npm:react",
+            "npm:react-grid-layout",
+            "@dashboard/core",
+            "npm:react-resizable"
+          ]
+        },
+        {
+          "file": "packages/dashboard-builder/src/components/config/ConfigForm.tsx",
+          "hash": "12809477275382070601",
+          "deps": [
+            "npm:react",
+            "npm:react-hook-form",
+            "npm:@hookform/resolvers",
+            "@dashboard/core"
+          ]
+        },
+        {
+          "file": "packages/dashboard-builder/src/components/config/DragAndDropFieldSelector.tsx",
+          "hash": "8988602297058549145",
+          "deps": [
+            "npm:react",
+            "npm:@dnd-kit/core",
+            "npm:@dnd-kit/utilities"
+          ]
+        },
+        {
+          "file": "packages/dashboard-builder/src/components/config/FullEditForm.tsx",
+          "hash": "6677441878276492555",
+          "deps": [
+            "npm:react",
+            "npm:react-hook-form",
+            "@dashboard/core"
+          ]
+        },
+        {
+          "file": "packages/dashboard-builder/src/components/config/ModalLayout.tsx",
+          "hash": "3418826594906534201",
+          "deps": [
+            "npm:react",
+            "npm:react-hook-form"
+          ]
+        },
+        {
+          "file": "packages/dashboard-builder/src/components/config/WidgetConfigModal.test.tsx",
+          "hash": "1370678331352543157",
+          "deps": [
+            "npm:react",
+            "npm:vitest",
+            "npm:@testing-library/react",
+            "npm:@testing-library/user-event"
+          ]
+        },
+        {
+          "file": "packages/dashboard-builder/src/components/config/WidgetConfigModal.tsx",
+          "hash": "17007102770917500927",
+          "deps": [
+            "npm:react",
+            "@dashboard/core"
+          ]
+        },
+        {
+          "file": "packages/dashboard-builder/src/components/config/WidgetPreview.tsx",
+          "hash": "10741833428149481548",
+          "deps": [
+            "npm:react",
+            "@dashboard/core"
+          ]
+        },
+        {
+          "file": "packages/dashboard-builder/src/components/config/auto/GeneratedConfigFields.tsx",
+          "hash": "7004284837319198931",
+          "deps": [
+            "npm:react",
+            "@dashboard/core",
+            "npm:react-hook-form"
+          ]
+        },
+        {
+          "file": "packages/dashboard-builder/src/components/config/form/FormColorPicker.tsx",
+          "hash": "208599636497934258",
+          "deps": [
+            "npm:react",
+            "npm:react-dom",
+            "npm:react-hook-form",
+            "npm:react-colorful"
+          ]
+        },
+        {
+          "file": "packages/dashboard-builder/src/components/config/form/FormFieldSelector.tsx",
+          "hash": "1681942576989478543",
+          "deps": [
+            "npm:react",
+            "npm:react-dom",
+            "npm:react-hook-form"
+          ]
+        },
+        {
+          "file": "packages/dashboard-builder/src/components/config/form/FormInput.tsx",
+          "hash": "17825726966592953493",
+          "deps": [
+            "npm:react",
+            "npm:react-hook-form"
+          ]
+        },
+        {
+          "file": "packages/dashboard-builder/src/components/config/form/FormSelect.tsx",
+          "hash": "14805076007029320677",
+          "deps": [
+            "npm:react",
+            "npm:react-dom",
+            "npm:react-hook-form"
+          ]
+        },
+        {
+          "file": "packages/dashboard-builder/src/components/config/form/FormToggle.tsx",
+          "hash": "9501647919753726353",
+          "deps": [
+            "npm:react",
+            "npm:react-hook-form"
+          ]
+        },
+        {
+          "file": "packages/dashboard-builder/src/components/config/form/index.ts",
+          "hash": "334930802688605761"
+        },
+        {
+          "file": "packages/dashboard-builder/src/components/config/generator/FieldGenerator.tsx",
+          "hash": "11252113778291111131",
+          "deps": [
+            "npm:react",
+            "npm:react-hook-form"
+          ]
+        },
+        {
+          "file": "packages/dashboard-builder/src/components/config/generator/fieldMetadata.ts",
+          "hash": "13840750124625702393"
+        },
+        {
+          "file": "packages/dashboard-builder/src/components/config/generator/index.ts",
+          "hash": "4964193698611343128"
+        },
+        {
+          "file": "packages/dashboard-builder/src/components/config/index.ts",
+          "hash": "1078243634548639813"
+        },
+        {
+          "file": "packages/dashboard-builder/src/components/config/sections/AdvancedConfigSection.tsx",
+          "hash": "13499821500553478161",
+          "deps": [
+            "npm:react",
+            "npm:react-hook-form"
+          ]
+        },
+        {
+          "file": "packages/dashboard-builder/src/components/config/sections/BasicConfigSection.tsx",
+          "hash": "1390708729249678658",
+          "deps": [
+            "npm:react"
+          ]
+        },
+        {
+          "file": "packages/dashboard-builder/src/components/config/sections/DataSourceConfigSection.tsx",
+          "hash": "1352832406449360604",
+          "deps": [
+            "npm:react",
+            "npm:react-hook-form"
+          ]
+        },
+        {
+          "file": "packages/dashboard-builder/src/components/config/sections/FiltersConfigSection.tsx",
+          "hash": "13738922522424891759",
+          "deps": [
+            "npm:react",
+            "npm:react-hook-form",
+            "@dashboard/core"
+          ]
+        },
+        {
+          "file": "packages/dashboard-builder/src/components/config/sections/InteractionsConfigSection.tsx",
+          "hash": "14680388447204452847",
+          "deps": [
+            "npm:react",
+            "npm:react-hook-form"
+          ]
+        },
+        {
+          "file": "packages/dashboard-builder/src/components/config/sections/StylingConfigSection.tsx",
+          "hash": "11148092633518358132",
+          "deps": [
+            "npm:react",
+            "npm:react-hook-form"
+          ]
+        },
+        {
+          "file": "packages/dashboard-builder/src/components/config/sections/VisualizationConfigSection.tsx",
+          "hash": "9205097770611902204",
+          "deps": [
+            "npm:react",
+            "npm:react-hook-form"
+          ]
+        },
+        {
+          "file": "packages/dashboard-builder/src/components/config/sections/index.ts",
+          "hash": "2703944096110616803"
+        },
+        {
+          "file": "packages/dashboard-builder/src/components/config/shared/Accordion.tsx",
+          "hash": "5007456101182908437",
+          "deps": [
+            "npm:react"
+          ]
+        },
+        {
+          "file": "packages/dashboard-builder/src/components/config/shared/Badge.tsx",
+          "hash": "16360908513169641889",
+          "deps": [
+            "npm:react"
+          ]
+        },
+        {
+          "file": "packages/dashboard-builder/src/components/config/shared/Button.tsx",
+          "hash": "12908810770063489937",
+          "deps": [
+            "npm:react"
+          ]
+        },
+        {
+          "file": "packages/dashboard-builder/src/components/config/shared/Card.tsx",
+          "hash": "14050531992926937645",
+          "deps": [
+            "npm:react"
+          ]
+        },
+        {
+          "file": "packages/dashboard-builder/src/components/config/shared/CodeEditor.tsx",
+          "hash": "15666968169248985987",
+          "deps": [
+            "npm:react"
+          ]
+        },
+        {
+          "file": "packages/dashboard-builder/src/components/config/shared/ColorPicker.tsx",
+          "hash": "8085679144809882866",
+          "deps": [
+            "npm:react"
+          ]
+        },
+        {
+          "file": "packages/dashboard-builder/src/components/config/shared/FieldPicker.tsx",
+          "hash": "11705366731290296894",
+          "deps": [
+            "npm:react"
+          ]
+        },
+        {
+          "file": "packages/dashboard-builder/src/components/config/shared/FormField.tsx",
+          "hash": "11861920690502333948",
+          "deps": [
+            "npm:react"
+          ]
+        },
+        {
+          "file": "packages/dashboard-builder/src/components/config/shared/Input.tsx",
+          "hash": "4951721453585378537",
+          "deps": [
+            "npm:react"
+          ]
+        },
+        {
+          "file": "packages/dashboard-builder/src/components/config/shared/MultiSelect.tsx",
+          "hash": "17985981285823037720",
+          "deps": [
+            "npm:react"
+          ]
+        },
+        {
+          "file": "packages/dashboard-builder/src/components/config/shared/NumberInput.tsx",
+          "hash": "2953298942751725435",
+          "deps": [
+            "npm:react"
+          ]
+        },
+        {
+          "file": "packages/dashboard-builder/src/components/config/shared/Select.tsx",
+          "hash": "9619152171123817045",
+          "deps": [
+            "npm:react"
+          ]
+        },
+        {
+          "file": "packages/dashboard-builder/src/components/config/shared/TabPanel.tsx",
+          "hash": "2365217795963514037",
+          "deps": [
+            "npm:react"
+          ]
+        },
+        {
+          "file": "packages/dashboard-builder/src/components/config/shared/Toggle.tsx",
+          "hash": "2684382399080008367",
+          "deps": [
+            "npm:react"
+          ]
+        },
+        {
+          "file": "packages/dashboard-builder/src/components/config/shared/ValidationMessage.tsx",
+          "hash": "5194297868354068809",
+          "deps": [
+            "npm:react"
+          ]
+        },
+        {
+          "file": "packages/dashboard-builder/src/components/config/shared/WidgetPicker.tsx",
+          "hash": "13593610856253904546",
+          "deps": [
+            "npm:react",
+            "@dashboard/core"
+          ]
+        },
+        {
+          "file": "packages/dashboard-builder/src/components/config/shared/index.ts",
+          "hash": "9815977612551616548"
+        },
+        {
+          "file": "packages/dashboard-builder/src/components/config/useValidation.ts",
+          "hash": "4537088149100515679",
+          "deps": [
+            "npm:react",
+            "@dashboard/core"
+          ]
+        },
+        {
+          "file": "packages/dashboard-builder/src/components/config/validation/index.ts",
+          "hash": "5883640693011809490"
+        },
+        {
+          "file": "packages/dashboard-builder/src/components/config/validation/validators.ts",
+          "hash": "9076182540763667102",
+          "deps": [
+            "@dashboard/core"
+          ]
+        },
+        {
+          "file": "packages/dashboard-builder/src/components/config/validation/widgetSchema.ts",
+          "hash": "18149661770936943043",
+          "deps": [
+            "npm:zod",
+            "@dashboard/core"
+          ]
+        },
+        {
+          "file": "packages/dashboard-builder/src/components/dashboard/CreateDashboardModal.tsx",
+          "hash": "8650605994989797543",
+          "deps": [
+            "npm:react"
+          ]
+        },
+        {
+          "file": "packages/dashboard-builder/src/components/dashboard/DashboardList.tsx",
+          "hash": "5757335552371800659",
+          "deps": [
+            "npm:react",
+            "@dashboard/core"
+          ]
+        },
+        {
+          "file": "packages/dashboard-builder/src/components/dashboard/DashboardPicker.tsx",
+          "hash": "17497264862828573250",
+          "deps": [
+            "npm:react",
+            "@dashboard/core"
+          ]
+        },
+        {
+          "file": "packages/dashboard-builder/src/components/dashboard/index.ts",
+          "hash": "5096552043607900570"
+        },
+        {
+          "file": "packages/dashboard-builder/src/components/error/ErrorBoundary.test.tsx",
+          "hash": "13614098529341660012",
+          "deps": [
+            "npm:vitest",
+            "npm:@testing-library/react",
+            "npm:@testing-library/user-event",
+            "npm:react"
+          ]
+        },
+        {
+          "file": "packages/dashboard-builder/src/components/error/ErrorBoundary.tsx",
+          "hash": "381370932081025438",
+          "deps": [
+            "npm:react"
+          ]
+        },
+        {
+          "file": "packages/dashboard-builder/src/components/filters/FilterBuilder.test.tsx",
+          "hash": "13513036335879673705",
+          "deps": [
+            "npm:vitest",
+            "npm:@testing-library/react",
+            "npm:@testing-library/user-event",
+            "@dashboard/core"
+          ]
+        },
+        {
+          "file": "packages/dashboard-builder/src/components/filters/FilterBuilder.tsx",
+          "hash": "17136781035070814713",
+          "deps": [
+            "npm:react",
+            "@dashboard/core"
+          ]
+        },
+        {
+          "file": "packages/dashboard-builder/src/components/sidebar/WidgetPalette.tsx",
+          "hash": "14324706593005848723",
+          "deps": [
+            "npm:react",
+            "@dashboard/core"
+          ]
+        },
+        {
+          "file": "packages/dashboard-builder/src/components/templates/TemplateBrowser.tsx",
+          "hash": "8637630121113274794",
+          "deps": [
+            "npm:react",
+            "@dashboard/core"
+          ]
+        },
+        {
+          "file": "packages/dashboard-builder/src/components/toolbar/DashboardToolbar.tsx",
+          "hash": "15786643860963931214",
+          "deps": [
+            "npm:react"
+          ]
+        },
+        {
+          "file": "packages/dashboard-builder/src/components/widgets/BaseWidget.tsx",
+          "hash": "12995310945762906577",
+          "deps": [
+            "npm:react",
+            "@dashboard/core"
+          ]
+        },
+        {
+          "file": "packages/dashboard-builder/src/components/widgets/DataTable.test.tsx",
+          "hash": "11558799422331884275",
+          "deps": [
+            "npm:vitest",
+            "npm:@testing-library/react",
+            "npm:@testing-library/user-event"
+          ]
+        },
+        {
+          "file": "packages/dashboard-builder/src/components/widgets/DataTable.tsx",
+          "hash": "8642465639691769287",
+          "deps": [
+            "npm:react",
+            "npm:@tanstack/react-table",
+            "@dashboard/core"
+          ]
+        },
+        {
+          "file": "packages/dashboard-builder/src/components/widgets/MetricCard.test.tsx",
+          "hash": "3351414550674902661",
+          "deps": [
+            "npm:vitest",
+            "npm:@testing-library/react",
+            "@dashboard/core"
+          ]
+        },
+        {
+          "file": "packages/dashboard-builder/src/components/widgets/MetricCard.tsx",
+          "hash": "11834897049719440547",
+          "deps": [
+            "npm:react",
+            "@dashboard/core"
+          ]
+        },
+        {
+          "file": "packages/dashboard-builder/src/components/widgets/SaveTemplateModal.tsx",
+          "hash": "11089990506236641805",
+          "deps": [
+            "npm:react",
+            "@dashboard/core"
+          ]
+        },
+        {
+          "file": "packages/dashboard-builder/src/components/widgets/SecureWidget.tsx",
+          "hash": "1782542590006961344",
+          "deps": [
+            "npm:react",
+            "@dashboard/core"
+          ]
+        },
+        {
+          "file": "packages/dashboard-builder/src/components/widgets/WidgetEngine.tsx",
+          "hash": "2650737080535665071",
+          "deps": [
+            "npm:react",
+            "@dashboard/core"
+          ]
+        },
+        {
+          "file": "packages/dashboard-builder/src/components/widgets/WidgetHeaderMenu.tsx",
+          "hash": "3837795577838527636",
+          "deps": [
+            "npm:react"
+          ]
+        },
+        {
+          "file": "packages/dashboard-builder/src/components/widgets/chartRegistry.tsx",
+          "hash": "837733233839595192",
+          "deps": [
+            "npm:react",
+            "@dashboard/core"
+          ]
+        },
+        {
+          "file": "packages/dashboard-builder/src/components/widgets/charts/BarChartWidget.tsx",
+          "hash": "4089938036553609315",
+          "deps": [
+            "npm:react",
+            "@dashboard/core"
+          ]
+        },
+        {
+          "file": "packages/dashboard-builder/src/components/widgets/charts/D3BarChartWidget.tsx",
+          "hash": "3923452235872803712",
+          "deps": [
+            "npm:react",
+            "@dashboard/core"
+          ]
+        },
+        {
+          "file": "packages/dashboard-builder/src/components/widgets/charts/D3BubbleChartWidget.tsx",
+          "hash": "11603679596085388104",
+          "deps": [
+            "npm:react",
+            "@dashboard/core"
+          ]
+        },
+        {
+          "file": "packages/dashboard-builder/src/components/widgets/charts/D3SunburstWidget.tsx",
+          "hash": "14440870617658390830",
+          "deps": [
+            "npm:react",
+            "@dashboard/core"
+          ]
+        },
+        {
+          "file": "packages/dashboard-builder/src/components/widgets/charts/GaugeWidget.tsx",
+          "hash": "13768154463358062916",
+          "deps": [
+            "npm:react",
+            "@dashboard/core"
+          ]
+        },
+        {
+          "file": "packages/dashboard-builder/src/components/widgets/charts/HeatmapWidget.tsx",
+          "hash": "12751693424749159568",
+          "deps": [
+            "npm:react",
+            "@dashboard/core"
+          ]
+        },
+        {
+          "file": "packages/dashboard-builder/src/components/widgets/charts/LineChartWidget.tsx",
+          "hash": "9097835602341161830",
+          "deps": [
+            "npm:react",
+            "@dashboard/core"
+          ]
+        },
+        {
+          "file": "packages/dashboard-builder/src/components/widgets/charts/PieChartWidget.tsx",
+          "hash": "411330912597008321",
+          "deps": [
+            "npm:react",
+            "@dashboard/core"
+          ]
+        },
+        {
+          "file": "packages/dashboard-builder/src/components/widgets/charts/ScatterChartWidget.tsx",
+          "hash": "16226532235373408081",
+          "deps": [
+            "npm:react",
+            "@dashboard/core"
+          ]
+        },
+        {
+          "file": "packages/dashboard-builder/src/components/widgets/charts/index.ts",
+          "hash": "7739220219661002513"
+        },
+        {
+          "file": "packages/dashboard-builder/src/components/widgets/core/WidgetContainer.tsx",
+          "hash": "6264438292273333085",
+          "deps": [
+            "npm:react"
+          ]
+        },
+        {
+          "file": "packages/dashboard-builder/src/config/environment.ts",
+          "hash": "14443855189455141702"
+        },
+        {
+          "file": "packages/dashboard-builder/src/data/DataProviderRegistry.ts",
+          "hash": "17531380948316163053",
+          "deps": [
+            "@dashboard/core"
+          ]
+        },
+        {
+          "file": "packages/dashboard-builder/src/data/QueryCache.ts",
+          "hash": "4715109113103480512",
+          "deps": [
+            "@dashboard/core"
+          ]
+        },
+        {
+          "file": "packages/dashboard-builder/src/data/index.ts",
+          "hash": "16400553634117668121"
+        },
+        {
+          "file": "packages/dashboard-builder/src/data/providers/CubeJSProvider.ts",
+          "hash": "2188562411124632392",
+          "deps": [
+            "@dashboard/core"
+          ]
+        },
+        {
+          "file": "packages/dashboard-builder/src/data/providers/SQLProvider.ts",
+          "hash": "4233128320758666548",
+          "deps": [
+            "@dashboard/core"
+          ]
+        },
+        {
+          "file": "packages/dashboard-builder/src/engine/WidgetContainer.tsx",
+          "hash": "14228435660400585759",
+          "deps": [
+            "npm:react"
+          ]
+        },
+        {
+          "file": "packages/dashboard-builder/src/engine/WidgetEngine.tsx",
+          "hash": "14025345544791367993",
+          "deps": [
+            "npm:react",
+            "@dashboard/core"
+          ]
+        },
+        {
+          "file": "packages/dashboard-builder/src/engine/WidgetStates.tsx",
+          "hash": "13605470455825265327",
+          "deps": [
+            "npm:react"
+          ]
+        },
+        {
+          "file": "packages/dashboard-builder/src/engine/index.ts",
+          "hash": "4222895372499804911"
+        },
+        {
+          "file": "packages/dashboard-builder/src/hooks/usePerformance.ts",
+          "hash": "13484776631298216114",
+          "deps": [
+            "npm:react"
+          ]
+        },
+        {
+          "file": "packages/dashboard-builder/src/hooks/useSchemaMetadata.ts",
+          "hash": "9386399106897848916",
+          "deps": [
+            "npm:react"
+          ]
+        },
+        {
+          "file": "packages/dashboard-builder/src/index.css",
+          "hash": "2112956624521445557"
+        },
+        {
+          "file": "packages/dashboard-builder/src/index.ts",
+          "hash": "16181759547943961497"
+        },
+        {
+          "file": "packages/dashboard-builder/src/interactions/EventBusManager.ts",
+          "hash": "14905003051607641708"
+        },
+        {
+          "file": "packages/dashboard-builder/src/interactions/InteractionRegistry.ts",
+          "hash": "10003263661839966146"
+        },
+        {
+          "file": "packages/dashboard-builder/src/interactions/ScopedEventBus.ts",
+          "hash": "11336357288770312299"
+        },
+        {
+          "file": "packages/dashboard-builder/src/interactions/handlers.ts",
+          "hash": "15832636924496653353",
+          "deps": [
+            "@dashboard/core"
+          ]
+        },
+        {
+          "file": "packages/dashboard-builder/src/interactions/index.ts",
+          "hash": "13933433519150435990"
+        },
+        {
+          "file": "packages/dashboard-builder/src/main.tsx",
+          "hash": "7242011190983200929",
+          "deps": [
+            "npm:react",
+            "npm:react-dom"
+          ]
+        },
+        {
+          "file": "packages/dashboard-builder/src/monitoring/PerformanceMonitor.ts",
+          "hash": "7881324850474281270"
+        },
+        {
+          "file": "packages/dashboard-builder/src/monitoring/index.ts",
+          "hash": "18068350473797628631"
+        },
+        {
+          "file": "packages/dashboard-builder/src/monitoring/usePerformanceMonitoring.ts",
+          "hash": "17463913743346436667",
+          "deps": [
+            "npm:react"
+          ]
+        },
+        {
+          "file": "packages/dashboard-builder/src/plugins/WidgetMetadata.ts",
+          "hash": "15553291281564781135"
+        },
+        {
+          "file": "packages/dashboard-builder/src/plugins/WidgetPluginRegistry.ts",
+          "hash": "7854985976087869203"
+        },
+        {
+          "file": "packages/dashboard-builder/src/plugins/defaultPlugins.ts",
+          "hash": "9602708778195996621"
+        },
+        {
+          "file": "packages/dashboard-builder/src/plugins/index.ts",
+          "hash": "9340275212585793972"
+        },
+        {
+          "file": "packages/dashboard-builder/src/plugins/renderers/LineChartRenderer.tsx",
+          "hash": "2714242507740591920",
+          "deps": [
+            "npm:react",
+            "npm:echarts"
+          ]
+        },
+        {
+          "file": "packages/dashboard-builder/src/services/MockDataGenerator.ts",
+          "hash": "6384118758974248501",
+          "deps": [
+            "@dashboard/core"
+          ]
+        },
+        {
+          "file": "packages/dashboard-builder/src/services/dashboardService.ts",
+          "hash": "4019202270748892874",
+          "deps": [
+            "@dashboard/core"
+          ]
+        },
+        {
+          "file": "packages/dashboard-builder/src/services/data/dataProviders.ts",
+          "hash": "9938106103066999414",
+          "deps": [
+            "@dashboard/core"
+          ]
+        },
+        {
+          "file": "packages/dashboard-builder/src/services/security/permissionService.ts",
+          "hash": "16088851968608620762",
+          "deps": [
+            "@dashboard/core"
+          ]
+        },
+        {
+          "file": "packages/dashboard-builder/src/services/templateService.test.ts",
+          "hash": "7069052911292950652",
+          "deps": [
+            "npm:vitest",
+            "@dashboard/core"
+          ]
+        },
+        {
+          "file": "packages/dashboard-builder/src/services/templateService.ts",
+          "hash": "11700128070786499003",
+          "deps": [
+            "@dashboard/core"
+          ]
+        },
+        {
+          "file": "packages/dashboard-builder/src/services/widgetTemplateService.ts",
+          "hash": "6118355305573531812"
+        },
+        {
+          "file": "packages/dashboard-builder/src/services/widgets/configMeta.ts",
+          "hash": "5672977331978744142",
+          "deps": [
+            "@dashboard/core"
+          ]
+        },
+        {
+          "file": "packages/dashboard-builder/src/services/widgets/defaultRegistry.tsx",
+          "hash": "3667447817333621895",
+          "deps": [
+            "npm:react",
+            "@dashboard/core"
+          ]
+        },
+        {
+          "file": "packages/dashboard-builder/src/services/widgets/eventBus.ts",
+          "hash": "16785514236401513772"
+        },
+        {
+          "file": "packages/dashboard-builder/src/services/widgets/types.ts",
+          "hash": "14750446795307942927",
+          "deps": [
+            "npm:react",
+            "@dashboard/core"
+          ]
+        },
+        {
+          "file": "packages/dashboard-builder/src/services/widgets/widgetRegistry.ts",
+          "hash": "14044436893705626206",
+          "deps": [
+            "@dashboard/core"
+          ]
+        },
+        {
+          "file": "packages/dashboard-builder/src/stores/dashboardStore.test.ts",
+          "hash": "4791276559721035915",
+          "deps": [
+            "npm:vitest",
+            "npm:@testing-library/react",
+            "@dashboard/core"
+          ]
+        },
+        {
+          "file": "packages/dashboard-builder/src/stores/dashboardStore.ts",
+          "hash": "602903045344126400",
+          "deps": [
+            "npm:zustand",
+            "@dashboard/core"
+          ]
+        },
+        {
+          "file": "packages/dashboard-builder/src/stores/dataContextStore.ts",
+          "hash": "9643106532564859200",
+          "deps": [
+            "npm:zustand",
+            "@dashboard/core"
+          ]
+        },
+        {
+          "file": "packages/dashboard-builder/src/stores/widgetTemplateStore.ts",
+          "hash": "17452608509395728331",
+          "deps": [
+            "npm:zustand"
+          ]
+        },
+        {
+          "file": "packages/dashboard-builder/src/templates/systemTemplates.ts",
+          "hash": "16400187931035333136",
+          "deps": [
+            "@dashboard/core"
+          ]
+        },
+        {
+          "file": "packages/dashboard-builder/src/test/setup.ts",
+          "hash": "7641072308735056793",
+          "deps": [
+            "npm:@testing-library/jest-dom",
+            "npm:@testing-library/react",
+            "npm:vitest"
+          ]
+        },
+        {
+          "file": "packages/dashboard-builder/src/types/data.ts",
+          "hash": "12791986596286678047",
+          "deps": [
+            "@dashboard/core"
+          ]
+        },
+        {
+          "file": "packages/dashboard-builder/src/types/index.ts",
+          "hash": "5216855193475298689",
+          "deps": [
+            "@dashboard/core"
+          ]
+        },
+        {
+          "file": "packages/dashboard-builder/src/types/interactions.ts",
+          "hash": "11396680390969016067",
+          "deps": [
+            "@dashboard/core"
+          ]
+        },
+        {
+          "file": "packages/dashboard-builder/src/types/widgetTemplate.ts",
+          "hash": "9372298328670917008",
+          "deps": [
+            "@dashboard/core"
+          ]
+        },
+        {
+          "file": "packages/dashboard-builder/src/types/widgets.ts",
+          "hash": "11447946072466560926",
+          "deps": [
+            "@dashboard/core"
+          ]
+        },
+        {
+          "file": "packages/dashboard-builder/src/utils/cn.ts",
+          "hash": "5890317589217869684",
+          "deps": [
+            "npm:clsx",
+            "npm:tailwind-merge"
+          ]
+        },
+        {
+          "file": "packages/dashboard-builder/src/utils/extractMetricValue.ts",
+          "hash": "10801704504356024645"
+        },
+        {
+          "file": "packages/dashboard-builder/src/utils/focusTrap.ts",
+          "hash": "527228684872536035"
+        },
+        {
+          "file": "packages/dashboard-builder/src/utils/performance.ts",
+          "hash": "15674443965336616086"
+        },
+        {
+          "file": "packages/dashboard-builder/src/utils/queryBuilder.ts",
+          "hash": "9181482065640849954",
+          "deps": [
+            "@dashboard/core"
+          ]
+        },
+        {
+          "file": "packages/dashboard-builder/src/utils/schemaValidation.ts",
+          "hash": "12563877011928218062",
+          "deps": [
+            "@dashboard/core"
+          ]
+        },
+        {
+          "file": "packages/dashboard-builder/tailwind.config.js",
+          "hash": "9088826868805565215"
+        },
+        {
+          "file": "packages/dashboard-builder/tsconfig.app.json",
+          "hash": "5465718486149434459"
+        },
+        {
+          "file": "packages/dashboard-builder/tsconfig.json",
+          "hash": "16963952561220792222"
+        },
+        {
+          "file": "packages/dashboard-builder/tsconfig.node.json",
+          "hash": "11862655124761714159"
+        },
+        {
+          "file": "packages/dashboard-builder/vite-env.d.ts",
+          "hash": "9742127416115292207"
+        },
+        {
+          "file": "packages/dashboard-builder/vite.config.ts",
+          "hash": "16225914092815047172",
+          "deps": [
+            "npm:vite",
+            "npm:@vitejs/plugin-react"
+          ]
+        },
+        {
+          "file": "packages/dashboard-builder/vitest.config.ts",
+          "hash": "1534957423758260863",
+          "deps": [
+            "npm:vitest",
+            "npm:@vitejs/plugin-react"
+          ]
+        }
+      ],
+      "@dashboard/api": [
+        {
+          "file": "packages/api/Claude.md",
+          "hash": "17529876956342161529"
+        },
+        {
+          "file": "packages/api/package.json",
+          "hash": "105649459088020946",
+          "deps": [
+            "npm:@types/cors",
+            "npm:@types/express",
+            "npm:@types/node",
+            "npm:@types/pg",
+            "npm:@types/supertest",
+            "npm:supertest",
+            "npm:tsx",
+            "npm:typescript",
+            "npm:vitest",
+            "@dashboard/core",
+            "@dashboard/data-layer",
+            "@dashboard/embed-sdk",
+            "npm:express",
+            "npm:cors",
+            "npm:dotenv",
+            "npm:jose",
+            "npm:node-fetch@3.3.2",
+            "npm:pg",
+            "npm:zod"
+          ]
+        },
+        {
+          "file": "packages/api/src/index.ts",
+          "hash": "7299079440375475486",
+          "deps": [
+            "npm:dotenv",
+            "npm:express",
+            "npm:cors"
+          ]
+        },
+        {
+          "file": "packages/api/src/middleware/auth.middleware.ts",
+          "hash": "9624917423332266761",
+          "deps": [
+            "npm:express",
+            "npm:jose"
+          ]
+        },
+        {
+          "file": "packages/api/src/middleware/errorHandler.ts",
+          "hash": "18311550402763213928",
+          "deps": [
+            "npm:express"
+          ]
+        },
+        {
+          "file": "packages/api/src/middleware/requestLogger.ts",
+          "hash": "7278177408330672457",
+          "deps": [
+            "npm:express"
+          ]
+        },
+        {
+          "file": "packages/api/src/models/schema-fixed.sql",
+          "hash": "2825290804437976424"
+        },
+        {
+          "file": "packages/api/src/models/schema.sql",
+          "hash": "9591904557428604597"
+        },
+        {
+          "file": "packages/api/src/routes/auth.routes.ts",
+          "hash": "313405951391569747",
+          "deps": [
+            "npm:express",
+            "npm:zod"
+          ]
+        },
+        {
+          "file": "packages/api/src/routes/cubes.routes.ts",
+          "hash": "3331624684030550617",
+          "deps": [
+            "npm:express"
+          ]
+        },
+        {
+          "file": "packages/api/src/routes/dashboard.routes.test.ts",
+          "hash": "13042985224290193601",
+          "deps": [
+            "npm:vitest",
+            "npm:express",
+            "npm:supertest",
+            "@dashboard/core"
+          ]
+        },
+        {
+          "file": "packages/api/src/routes/dashboard.routes.ts",
+          "hash": "15895952631997814500",
+          "deps": [
+            "npm:express",
+            "npm:zod"
+          ]
+        },
+        {
+          "file": "packages/api/src/routes/embed.routes.ts",
+          "hash": "11208041822381669753",
+          "deps": [
+            "npm:express",
+            "npm:zod",
+            "@dashboard/embed-sdk"
+          ]
+        },
+        {
+          "file": "packages/api/src/routes/health.routes.ts",
+          "hash": "10776069917849702222",
+          "deps": [
+            "npm:express"
+          ]
+        },
+        {
+          "file": "packages/api/src/routes/query.routes.ts",
+          "hash": "11699574080398622560",
+          "deps": [
+            "npm:express",
+            "npm:zod",
+            "@dashboard/core"
+          ]
+        },
+        {
+          "file": "packages/api/src/services/cubeMetadata.service.ts",
+          "hash": "6289443446952268086",
+          "deps": [
+            "npm:node-fetch@3.3.2"
+          ]
+        },
+        {
+          "file": "packages/api/src/services/dashboard.service.ts",
+          "hash": "10068606978866376395",
+          "deps": [
+            "@dashboard/core"
+          ]
+        },
+        {
+          "file": "packages/api/src/services/db.service.ts",
+          "hash": "2064830275926849659",
+          "deps": [
+            "npm:pg"
+          ]
+        },
+        {
+          "file": "packages/api/src/services/query.service.ts",
+          "hash": "4755772162859985378",
+          "deps": [
+            "@dashboard/core",
+            "@dashboard/data-layer",
+            "npm:node-fetch@3.3.2"
+          ]
+        },
+        {
+          "file": "packages/api/src/test/setup.ts",
+          "hash": "10021839769960568641",
+          "deps": [
+            "npm:vitest"
+          ]
+        },
+        {
+          "file": "packages/api/tsconfig.json",
+          "hash": "4539180547215035106"
+        },
+        {
+          "file": "packages/api/vitest.config.ts",
+          "hash": "18153708891887668286",
+          "deps": [
+            "npm:vitest"
+          ]
+        }
+      ],
+      "@dashboard/embed-demo": [
+        {
+          "file": "packages/embed-demo/.env.example",
+          "hash": "1147313219039866359"
+        },
+        {
+          "file": "packages/embed-demo/AGENTS.md",
+          "hash": "15629917421039778361"
+        },
+        {
+          "file": "packages/embed-demo/Claude.md",
+          "hash": "8172525662686791975"
+        },
+        {
+          "file": "packages/embed-demo/PLAYWRIGHT_SETUP.md",
+          "hash": "102404808640345780"
+        },
+        {
+          "file": "packages/embed-demo/README.md",
+          "hash": "6554953747334298032"
+        },
+        {
+          "file": "packages/embed-demo/e2e/auth.setup.ts",
+          "hash": "1500662221872036415",
+          "deps": [
+            "npm:@playwright/test"
+          ]
+        },
+        {
+          "file": "packages/embed-demo/e2e/auth.spec.ts",
+          "hash": "5365517847929940487",
+          "deps": [
+            "npm:@playwright/test"
+          ]
+        },
+        {
+          "file": "packages/embed-demo/e2e/dashboard-builder.spec.ts",
+          "hash": "18127457775184277113"
+        },
+        {
+          "file": "packages/embed-demo/e2e/embedding.spec.ts",
+          "hash": "1988951422341607181"
+        },
+        {
+          "file": "packages/embed-demo/e2e/fixtures/auth.ts",
+          "hash": "8688171352606877312",
+          "deps": [
+            "npm:@playwright/test"
+          ]
+        },
+        {
+          "file": "packages/embed-demo/e2e/fixtures/test-data.ts",
+          "hash": "7864088175688893170"
+        },
+        {
+          "file": "packages/embed-demo/index.html",
+          "hash": "17945615441316582123"
+        },
+        {
+          "file": "packages/embed-demo/package.json",
+          "hash": "5885938208661880637",
+          "deps": [
+            "npm:@types/react",
+            "npm:@types/react-dom",
+            "npm:@vitejs/plugin-react@4.7.0",
+            "npm:typescript",
+            "npm:vite",
+            "@dashboard/core",
+            "@dashboard/dashboard-builder",
+            "@dashboard/embed-sdk",
+            "npm:@tanstack/react-query",
+            "npm:@types/react-syntax-highlighter",
+            "npm:axios",
+            "npm:date-fns",
+            "npm:echarts",
+            "npm:echarts-for-react",
+            "npm:lucide-react",
+            "npm:react",
+            "npm:react-dom",
+            "npm:react-router-dom",
+            "npm:react-syntax-highlighter"
+          ]
+        },
+        {
+          "file": "packages/embed-demo/playwright.config.ts",
+          "hash": "9401182796884764311",
+          "deps": [
+            "npm:@playwright/test"
+          ]
+        },
+        {
+          "file": "packages/embed-demo/src/App.tsx",
+          "hash": "11213841336125907206",
+          "deps": [
+            "npm:react-router-dom",
+            "npm:@tanstack/react-query"
+          ]
+        },
+        {
+          "file": "packages/embed-demo/src/components/CodeExample.tsx",
+          "hash": "3803673651168107628",
+          "deps": [
+            "npm:react",
+            "npm:react-syntax-highlighter",
+            "npm:lucide-react"
+          ]
+        },
+        {
+          "file": "packages/embed-demo/src/components/DemoContainer.tsx",
+          "hash": "3654942588861859731",
+          "deps": [
+            "npm:react"
+          ]
+        },
+        {
+          "file": "packages/embed-demo/src/components/ErrorBoundary.tsx",
+          "hash": "1417926192147498989",
+          "deps": [
+            "npm:react",
+            "npm:lucide-react"
+          ]
+        },
+        {
+          "file": "packages/embed-demo/src/components/Navigation.tsx",
+          "hash": "7710783637541369781",
+          "deps": [
+            "npm:react-router-dom",
+            "npm:lucide-react"
+          ]
+        },
+        {
+          "file": "packages/embed-demo/src/components/ProtectedRoute.tsx",
+          "hash": "3254637689910671357",
+          "deps": [
+            "npm:react",
+            "npm:react-router-dom",
+            "npm:lucide-react"
+          ]
+        },
+        {
+          "file": "packages/embed-demo/src/context/AuthContext.tsx",
+          "hash": "15106027512575586584",
+          "deps": [
+            "npm:react"
+          ]
+        },
+        {
+          "file": "packages/embed-demo/src/main.tsx",
+          "hash": "298148235111111850",
+          "deps": [
+            "npm:react",
+            "npm:react-dom"
+          ]
+        },
+        {
+          "file": "packages/embed-demo/src/pages/BasicEmbedding.tsx",
+          "hash": "10835928219207710020",
+          "deps": [
+            "npm:react",
+            "npm:@tanstack/react-query",
+            "@dashboard/embed-sdk",
+            "@dashboard/core",
+            "npm:lucide-react"
+          ]
+        },
+        {
+          "file": "packages/embed-demo/src/pages/DashboardBuilder.tsx",
+          "hash": "2604338950216384750",
+          "deps": [
+            "npm:react",
+            "npm:react-router-dom",
+            "@dashboard/dashboard-builder",
+            "npm:lucide-react"
+          ]
+        },
+        {
+          "file": "packages/embed-demo/src/pages/Dashboards.tsx",
+          "hash": "3214939001708446428",
+          "deps": [
+            "npm:react",
+            "npm:react-router-dom",
+            "npm:@tanstack/react-query",
+            "@dashboard/core",
+            "npm:lucide-react"
+          ]
+        },
+        {
+          "file": "packages/embed-demo/src/pages/EmbedViewer.tsx",
+          "hash": "3616908182261394538",
+          "deps": [
+            "npm:react",
+            "npm:react-router-dom",
+            "@dashboard/core",
+            "@dashboard/dashboard-builder",
+            "npm:lucide-react"
+          ]
+        },
+        {
+          "file": "packages/embed-demo/src/pages/FilterControls.tsx",
+          "hash": "11852831978031809482",
+          "deps": [
+            "npm:react",
+            "npm:@tanstack/react-query",
+            "@dashboard/embed-sdk",
+            "@dashboard/core",
+            "npm:lucide-react"
+          ]
+        },
+        {
+          "file": "packages/embed-demo/src/pages/Home.tsx",
+          "hash": "3569739550956219691",
+          "deps": [
+            "npm:react-router-dom",
+            "npm:@tanstack/react-query",
+            "npm:lucide-react",
+            "@dashboard/core"
+          ]
+        },
+        {
+          "file": "packages/embed-demo/src/pages/Login.tsx",
+          "hash": "6818492848665708155",
+          "deps": [
+            "npm:react",
+            "npm:react-router-dom",
+            "npm:lucide-react"
+          ]
+        },
+        {
+          "file": "packages/embed-demo/src/services/api.ts",
+          "hash": "217602544700891806",
+          "deps": [
+            "npm:axios",
+            "@dashboard/core"
+          ]
+        },
+        {
+          "file": "packages/embed-demo/src/services/cubeQueryTranslator.ts",
+          "hash": "3939914262254954197"
+        },
+        {
+          "file": "packages/embed-demo/src/styles/demo.css",
+          "hash": "7756243321509446694"
+        },
+        {
+          "file": "packages/embed-demo/src/vite-env.d.ts",
+          "hash": "18200827557280169321"
+        },
+        {
+          "file": "packages/embed-demo/tsconfig.json",
+          "hash": "13497277475389503777"
+        },
+        {
+          "file": "packages/embed-demo/tsconfig.node.json",
+          "hash": "961723438190385622"
+        },
+        {
+          "file": "packages/embed-demo/vite.config.ts",
+          "hash": "14756215907786266842",
+          "deps": [
+            "npm:vite",
+            "npm:@vitejs/plugin-react@4.7.0"
+          ]
+        }
+      ],
+      "@dashboard/embed-sdk": [
+        {
+          "file": "packages/embed-sdk/Claude.md",
+          "hash": "7543470681037559153"
+        },
+        {
+          "file": "packages/embed-sdk/embed.html",
+          "hash": "10429739153500247675"
+        },
+        {
+          "file": "packages/embed-sdk/package.json",
+          "hash": "3362844099595701041",
+          "deps": [
+            "npm:@vitejs/plugin-react@4.7.0",
+            "npm:typescript",
+            "npm:vite",
+            "@dashboard/core",
+            "@dashboard/dashboard-builder",
+            "npm:jose",
+            "npm:react",
+            "npm:react-dom"
+          ]
+        },
+        {
+          "file": "packages/embed-sdk/src/components/EmbedViewer.tsx",
+          "hash": "6608407968936887482",
+          "deps": [
+            "npm:react",
+            "@dashboard/core"
+          ]
+        },
+        {
+          "file": "packages/embed-sdk/src/embed.css",
+          "hash": "17184234533667902427"
+        },
+        {
+          "file": "packages/embed-sdk/src/embed.tsx",
+          "hash": "11026653339949183673",
+          "deps": [
+            "npm:react",
+            "npm:react-dom"
+          ]
+        },
+        {
+          "file": "packages/embed-sdk/src/index.ts",
+          "hash": "10035487008985788130"
+        },
+        {
+          "file": "packages/embed-sdk/src/sdk/DashboardEmbedSDK.ts",
+          "hash": "915512179415524866"
+        },
+        {
+          "file": "packages/embed-sdk/src/security/jwt.service.ts",
+          "hash": "17605326356129291993",
+          "deps": [
+            "npm:jose"
+          ]
+        },
+        {
+          "file": "packages/embed-sdk/tsconfig.json",
+          "hash": "6190946419689120359"
+        },
+        {
+          "file": "packages/embed-sdk/vite.config.ts",
+          "hash": "6041930807803834212",
+          "deps": [
+            "npm:vite",
+            "npm:@vitejs/plugin-react@4.7.0"
+          ]
+        }
+      ],
+      "vulnerability-dashboard-platform": [
+        {
+          "file": ".env.example",
+          "hash": "1917412678701346679"
+        },
+        {
+          "file": ".gitignore",
+          "hash": "5139747732526418705"
+        },
+        {
+          "file": "1.json",
+          "hash": "7769276939695644947"
+        },
+        {
+          "file": "AGENTS.md",
+          "hash": "9513920093957826918"
+        },
+        {
+          "file": "API.md",
+          "hash": "17267025876438482084"
+        },
+        {
+          "file": "DEVELOPER_GUIDE.md",
+          "hash": "1330235678860453215"
+        },
+        {
+          "file": "IMPLEMENTATION_SUMMARY.md",
+          "hash": "18174596415525756779"
+        },
+        {
+          "file": "LOCAL_DATABASES_SUMMARY.md",
+          "hash": "2406486792094318462"
+        },
+        {
+          "file": "LOCAL_SETUP.md",
+          "hash": "11188937942672395101"
+        },
+        {
+          "file": "PROJECT.md",
+          "hash": "2938288671264113637"
+        },
+        {
+          "file": "QUICK_REFERENCE.md",
+          "hash": "11881848384357089571"
+        },
+        {
+          "file": "README.md",
+          "hash": "11840610257915652124"
+        },
+        {
+          "file": "SEEDING.md",
+          "hash": "12271024838276653253"
+        },
+        {
+          "file": "SETUP_COMPLETE.md",
+          "hash": "14203064112241731752"
+        },
+        {
+          "file": "TASKS_COMPLETED.md",
+          "hash": "12748165181493707749"
+        },
+        {
+          "file": "TESTING.md",
+          "hash": "10589416402027341773"
+        },
+        {
+          "file": "docker-compose.yml",
+          "hash": "7559186602173850154"
+        },
+        {
+          "file": "eslint.config.js",
+          "hash": "14300329805392084141",
+          "deps": [
+            "npm:@eslint/js",
+            "npm:globals",
+            "npm:eslint-plugin-react-hooks",
+            "npm:eslint-plugin-react-refresh",
+            "npm:typescript-eslint",
+            "npm:eslint"
+          ]
+        },
+        {
+          "file": "index.html",
+          "hash": "18372431808692398214"
+        },
+        {
+          "file": "model/1.json",
+          "hash": "12201120407396565381"
+        },
+        {
+          "file": "model/cubes/assets.js",
+          "hash": "6996828069674195540"
+        },
+        {
+          "file": "model/cubes/compliance_events.js",
+          "hash": "15516104252414657442"
+        },
+        {
+          "file": "model/cubes/org_security_score_summary.js",
+          "hash": "2200580491047012660"
+        },
+        {
+          "file": "model/cubes/scan_results.js",
+          "hash": "15961897849628972900"
+        },
+        {
+          "file": "model/cubes/security_scores.js",
+          "hash": "7878649439547296519"
+        },
+        {
+          "file": "model/cubes/vulnerabilities.js",
+          "hash": "2884975955791352891"
+        },
+        {
+          "file": "model/cubes/vulnerabilities_daily_summary.js",
+          "hash": "11329491476459921312"
+        },
+        {
+          "file": "model/views/example_view.yml",
+          "hash": "5504071816687547849"
+        },
+        {
+          "file": "nx.json",
+          "hash": "6349188718304334368"
+        },
+        {
+          "file": "package-lock.json",
+          "hash": "15018298963859468335"
+        },
+        {
+          "file": "package.json",
+          "hash": "10425193521172111054",
+          "deps": [
+            "npm:@eslint/js",
+            "npm:@nx/vite",
+            "npm:@nx/workspace",
+            "npm:@playwright/test",
+            "npm:@testing-library/jest-dom",
+            "npm:@testing-library/react",
+            "npm:@testing-library/user-event",
+            "npm:@types/node",
+            "npm:@types/react",
+            "npm:@types/react-dom",
+            "npm:@vitejs/plugin-react",
+            "npm:@vitest/ui",
+            "npm:eslint",
+            "npm:eslint-plugin-react-hooks",
+            "npm:eslint-plugin-react-refresh",
+            "npm:globals",
+            "npm:happy-dom",
+            "npm:jsdom",
+            "npm:nx",
+            "npm:playwright",
+            "npm:typescript",
+            "npm:typescript-eslint",
+            "npm:vite",
+            "npm:vitest",
+            "npm:@monaco-editor/react",
+            "npm:react",
+            "npm:react-colorful",
+            "npm:react-dom"
+          ]
+        },
+        {
+          "file": "public/vite.svg",
+          "hash": "16046085400642193116"
+        },
+        {
+          "file": "scripts/fix-clickhouse-auth.sh",
+          "hash": "13361797212679357855"
+        },
+        {
+          "file": "scripts/init-local-databases.sh",
+          "hash": "2142212444350805814"
+        },
+        {
+          "file": "scripts/seed-clickhouse-10m.sh",
+          "hash": "5234922439527522624"
+        },
+        {
+          "file": "scripts/seed-clickhouse-10m.sql",
+          "hash": "8217728838504969736"
+        },
+        {
+          "file": "scripts/seed-clickhouse.sql",
+          "hash": "8759145264252025784"
+        },
+        {
+          "file": "scripts/seed-databases.sh",
+          "hash": "7273170060509485228"
+        },
+        {
+          "file": "scripts/seed-local.sh",
+          "hash": "7721429994972368998"
+        },
+        {
+          "file": "scripts/seed-postgres.sql",
+          "hash": "11238315802539303630"
+        },
+        {
+          "file": "test-api.js",
+          "hash": "13768133375893633055",
+          "deps": [
+            "npm:dotenv"
+          ]
+        },
+        {
+          "file": "test-endpoints.sh",
+          "hash": "16433559596532170248"
+        },
+        {
+          "file": "tsconfig.app.json",
+          "hash": "5465718486149434459"
+        },
+        {
+          "file": "tsconfig.json",
+          "hash": "3320063412677206086"
+        },
+        {
+          "file": "tsconfig.node.json",
+          "hash": "11862655124761714159"
+        },
+        {
+          "file": "vite.config.ts",
+          "hash": "16225914092815047172",
+          "deps": [
+            "npm:vite",
+            "npm:@vitejs/plugin-react"
+          ]
+        }
+      ],
+      "@dashboard/data-layer": [
+        {
+          "file": "packages/data-layer/.cubestore/data/cachestore/000010.sst",
+          "hash": "15176714664545165200"
+        },
+        {
+          "file": "packages/data-layer/.cubestore/data/cachestore/CURRENT",
+          "hash": "14701007674876193979"
+        },
+        {
+          "file": "packages/data-layer/.cubestore/data/cachestore/IDENTITY",
+          "hash": "6014357560120718858"
+        },
+        {
+          "file": "packages/data-layer/.cubestore/data/cachestore/LOCK",
+          "hash": "3244421341483603138"
+        },
+        {
+          "file": "packages/data-layer/.cubestore/data/cachestore/LOG",
+          "hash": "7504879219647054210"
+        },
+        {
+          "file": "packages/data-layer/.cubestore/data/cachestore/LOG.old.1761767033147363",
+          "hash": "923449516782017895"
+        },
+        {
+          "file": "packages/data-layer/.cubestore/data/cachestore/LOG.old.1761905214872483",
+          "hash": "1947865533116461564"
+        },
+        {
+          "file": "packages/data-layer/.cubestore/data/cachestore/MANIFEST-000018",
+          "hash": "14579804413128699355"
+        },
+        {
+          "file": "packages/data-layer/.cubestore/data/cachestore/OPTIONS-000020",
+          "hash": "11856896427695181881"
+        },
+        {
+          "file": "packages/data-layer/.cubestore/data/cachestore/OPTIONS-000022",
+          "hash": "10275843206302050460"
+        },
+        {
+          "file": "packages/data-layer/.cubestore/data/metastore/000008.sst",
+          "hash": "8408557092711757249"
+        },
+        {
+          "file": "packages/data-layer/.cubestore/data/metastore/CURRENT",
+          "hash": "16451630411948398592"
+        },
+        {
+          "file": "packages/data-layer/.cubestore/data/metastore/IDENTITY",
+          "hash": "16944668425154320529"
+        },
+        {
+          "file": "packages/data-layer/.cubestore/data/metastore/LOCK",
+          "hash": "3244421341483603138"
+        },
+        {
+          "file": "packages/data-layer/.cubestore/data/metastore/LOG",
+          "hash": "16068670711958886918"
+        },
+        {
+          "file": "packages/data-layer/.cubestore/data/metastore/LOG.old.1761767018134532",
+          "hash": "12610932948690870895"
+        },
+        {
+          "file": "packages/data-layer/.cubestore/data/metastore/LOG.old.1761905199836832",
+          "hash": "12718802007260137876"
+        },
+        {
+          "file": "packages/data-layer/.cubestore/data/metastore/MANIFEST-000014",
+          "hash": "4696113512051070687"
+        },
+        {
+          "file": "packages/data-layer/.cubestore/data/metastore/OPTIONS-000012",
+          "hash": "3966829505032048971"
+        },
+        {
+          "file": "packages/data-layer/.cubestore/data/metastore/OPTIONS-000016",
+          "hash": "3419840996794255855"
+        },
+        {
+          "file": "packages/data-layer/Claude.md",
+          "hash": "2039861461792849757"
+        },
+        {
+          "file": "packages/data-layer/Dockerfile",
+          "hash": "5741390235052631016"
+        },
+        {
+          "file": "packages/data-layer/model/cubes/assets.js",
+          "hash": "6996828069674195540"
+        },
+        {
+          "file": "packages/data-layer/model/cubes/compliance_events.js",
+          "hash": "15516104252414657442"
+        },
+        {
+          "file": "packages/data-layer/model/cubes/org_security_score_summary.js",
+          "hash": "2200580491047012660"
+        },
+        {
+          "file": "packages/data-layer/model/cubes/scan_results.js",
+          "hash": "15961897849628972900"
+        },
+        {
+          "file": "packages/data-layer/model/cubes/security_scores.js",
+          "hash": "7878649439547296519"
+        },
+        {
+          "file": "packages/data-layer/model/cubes/vulnerabilities.js",
+          "hash": "10655383921122794867"
+        },
+        {
+          "file": "packages/data-layer/model/cubes/vulnerabilities_daily_summary.js",
+          "hash": "11329491476459921312"
+        },
+        {
+          "file": "packages/data-layer/model/views/example_view.yml",
+          "hash": "5504071816687547849"
+        },
+        {
+          "file": "packages/data-layer/package.json",
+          "hash": "9554184890077460264",
+          "deps": [
+            "npm:@types/node",
+            "npm:tsx",
+            "npm:typescript",
+            "npm:@cubejs-backend/clickhouse-driver",
+            "npm:@cubejs-backend/server",
+            "npm:@cubejs-backend/server-core",
+            "npm:casbin",
+            "npm:dotenv@17.2.3",
+            "npm:redis"
+          ]
+        },
+        {
+          "file": "packages/data-layer/schema/Vulnerabilities.js",
+          "hash": "6504717780446811629"
+        },
+        {
+          "file": "packages/data-layer/schema/clickhouse-schema.sql",
+          "hash": "14830236895351241219"
+        },
+        {
+          "file": "packages/data-layer/src/cache/redis.service.ts",
+          "hash": "3952132740107085124",
+          "deps": [
+            "npm:redis",
+            "@dashboard/core"
+          ]
+        },
+        {
+          "file": "packages/data-layer/src/cube/cube.config.js",
+          "hash": "2744801944800960424"
+        },
+        {
+          "file": "packages/data-layer/src/cube/cube.config.ts",
+          "hash": "10791867347547183581",
+          "deps": [
+            "npm:@cubejs-backend/server-core"
+          ]
+        },
+        {
+          "file": "packages/data-layer/src/cube/server.js",
+          "hash": "2955767158196477853",
+          "deps": [
+            "npm:dotenv@17.2.3",
+            "npm:@cubejs-backend/server"
+          ]
+        },
+        {
+          "file": "packages/data-layer/src/cube/server.ts",
+          "hash": "17803354493899948178",
+          "deps": [
+            "npm:@cubejs-backend/server"
+          ]
+        },
+        {
+          "file": "packages/data-layer/src/index.ts",
+          "hash": "6315957616700217263"
+        },
+        {
+          "file": "packages/data-layer/src/security/abac.service.ts",
+          "hash": "8919879736024392259",
+          "deps": [
+            "npm:casbin",
+            "@dashboard/core"
+          ]
+        },
+        {
+          "file": "packages/data-layer/tsconfig.json",
+          "hash": "10505566603626071230"
+        }
+      ]
+    },
+    "nonProjectFiles": []
+  },
+  "externalNodesHash": "16985077133143611206"
+}

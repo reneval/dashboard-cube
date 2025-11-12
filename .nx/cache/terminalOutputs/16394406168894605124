@@ -1,0 +1,25 @@
+
+> @dashboard/data-layer@1.0.0 dev
+> node src/cube/server.ts
+
+node:internal/modules/esm/get_format:219
+  throw new ERR_UNKNOWN_FILE_EXTENSION(ext, filepath);
+        ^
+
+TypeError [ERR_UNKNOWN_FILE_EXTENSION]: Unknown file extension ".ts" for /Users/stishenko/dev/jappware/dashboard-ui/packages/data-layer/src/cube/server.ts
+[90m    at Object.getFileProtocolModuleFormat [as file:] (node:internal/modules/esm/get_format:219:9)[39m
+[90m    at defaultGetFormat (node:internal/modules/esm/get_format:245:36)[39m
+[90m    at defaultLoad (node:internal/modules/esm/load:120:22)[39m
+[90m    at async ModuleLoader.loadAndTranslate (node:internal/modules/esm/loader:580:32)[39m
+[90m    at async ModuleJob._link (node:internal/modules/esm/module_job:116:19)[39m {
+  code: [32m'ERR_UNKNOWN_FILE_EXTENSION'[39m
+}
+
+Node.js v22.16.0
+npm error Lifecycle script `dev` failed with error:
+npm error code 1
+npm error path /Users/stishenko/dev/jappware/dashboard-ui/packages/data-layer
+npm error workspace @dashboard/data-layer@1.0.0
+npm error location /Users/stishenko/dev/jappware/dashboard-ui/packages/data-layer
+npm error command failed
+npm error command sh -c node src/cube/server.ts

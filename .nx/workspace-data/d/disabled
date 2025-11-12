@@ -1,0 +1,26 @@
+Failed to start or connect to the Nx Daemon process.
+
+Messages from the log:
+Error: listen EPERM: operation not permitted /private/var/folders/cz/m9ldtxzj42q6yz04ld51vhxm0000gn/T/cfdf279608d5aeefa543/d.sock
+    at Server.setupListenHandle [as _listen2] (node:net:1917:21)
+    at listenInCluster (node:net:1996:12)
+    at Server.listen (node:net:2118:5)
+    at /Users/stishenko/dev/jappware/dashboard-ui/node_modules/nx/src/daemon/server/server.js:381:20
+    at new Promise (<anonymous>)
+    at startServer (/Users/stishenko/dev/jappware/dashboard-ui/node_modules/nx/src/daemon/server/server.js:379:12)
+    at async /Users/stishenko/dev/jappware/dashboard-ui/node_modules/nx/src/daemon/server/start.js:8:9
+Emitted 'error' event on Server instance at:
+    at emitErrorNT (node:net:1975:8)
+    at process.processTicksAndRejections (node:internal/process/task_queues:90:21) {
+  code: 'EPERM',
+  errno: -1,
+  syscall: 'listen',
+  address: '/private/var/folders/cz/m9ldtxzj42q6yz04ld51vhxm0000gn/T/cfdf279608d5aeefa543/d.sock',
+  port: -1
+}
+
+Node.js v22.16.0
+
+
+
+More information: /Users/stishenko/dev/jappware/dashboard-ui/.nx/workspace-data/d/daemon.log

@@ -1,0 +1,265 @@
+[
+  {
+    "id": "1762137676148-ketzjh5ki",
+    "type": "chart",
+    "query": {
+      "cube": "vulnerabilities",
+      "baseQuery": "SELECT * FROM vulnerabilities",
+      "parameters": [],
+      "organizationField": "organization_id",
+      "requiredAttributes": []
+    },
+    "title": "New Donut Chart",
+    "filters": [],
+    "dataSource": {
+      "id": "default",
+      "name": "Default Data Source",
+      "type": "clickhouse",
+      "connection": {}
+    },
+    "interactions": [],
+    "visualization": {
+      "type": "echarts",
+      "mapping": {
+        "xAxis": "vulnerabilities.status",
+        "yAxis": [
+          "vulnerabilities.count"
+        ],
+        "series": "",
+        "metrics": [],
+        "dimensions": []
+      },
+      "options": {
+        "showLabels": true,
+        "showLegend": true,
+        "innerRadius": "40%",
+        "labelFormat": "{b}: {d}%",
+        "outerRadius": "70%",
+        "showLabelLines": true
+      },
+      "styling": {
+        "colors": [
+          "#3b82f6",
+          "#8b5cf6",
+          "#ec4899",
+          "#f59e0b",
+          "#10b981",
+          "#06b6d4"
+        ]
+      },
+      "chartType": "pie"
+    },
+    "refreshInterval": 100
+  },
+  {
+    "id": "1762137726425-lpoh625fh",
+    "type": "chart",
+    "query": {
+      "cube": "security_scores",
+      "baseQuery": "SELECT * FROM vulnerabilities",
+      "parameters": [],
+      "organizationField": "organization_id",
+      "requiredAttributes": []
+    },
+    "title": "New Pie Chart",
+    "filters": [],
+    "dataSource": {
+      "id": "default",
+      "name": "Default Data Source",
+      "type": "clickhouse",
+      "connection": {}
+    },
+    "interactions": [],
+    "visualization": {
+      "type": "echarts",
+      "mapping": {
+        "xAxis": "security_scores.category",
+        "yAxis": [
+          "security_scores.count"
+        ],
+        "series": "",
+        "metrics": [],
+        "dimensions": []
+      },
+      "options": {
+        "showLabels": true,
+        "showLegend": true,
+        "labelFormat": "{b}: {d}%",
+        "outerRadius": "70%",
+        "showLabelLines": true
+      },
+      "styling": {
+        "colors": [
+          "#3b82f6",
+          "#8b5cf6",
+          "#ec4899",
+          "#f59e0b",
+          "#10b981",
+          "#06b6d4"
+        ]
+      },
+      "chartType": "pie"
+    },
+    "refreshInterval": 100
+  },
+  {
+    "id": "1762137784691-q47bjt194",
+    "type": "metric",
+    "query": {
+      "baseQuery": "SELECT * FROM vulnerabilities",
+      "parameters": [],
+      "organizationField": "organization_id",
+      "requiredAttributes": []
+    },
+    "title": "New Metric",
+    "filters": [],
+    "dataSource": {
+      "id": "default",
+      "name": "Default Data Source",
+      "type": "clickhouse",
+      "connection": {}
+    },
+    "interactions": [],
+    "visualization": {
+      "type": "metric",
+      "mapping": {},
+      "options": {},
+      "styling": {
+        "colors": [
+          "#3b82f6"
+        ]
+      }
+    },
+    "refreshInterval": 100
+  },
+  {
+    "id": "1762137818884-ynscw64w3",
+    "type": "chart",
+    "query": {
+      "cube": "assets",
+      "baseQuery": "SELECT * FROM vulnerabilities",
+      "parameters": [],
+      "organizationField": "organization_id",
+      "requiredAttributes": []
+    },
+    "title": "New Area Chart",
+    "filters": [],
+    "dataSource": {
+      "id": "default",
+      "name": "Default Data Source",
+      "type": "clickhouse",
+      "connection": {}
+    },
+    "interactions": [],
+    "visualization": {
+      "type": "echarts",
+      "mapping": {
+        "xAxis": "assets.team_id",
+        "yAxis": [
+          "assets.count"
+        ],
+        "metrics": [],
+        "dimensions": []
+      },
+      "options": {
+        "area": true,
+        "smooth": true
+      },
+      "styling": {
+        "colors": [
+          "#3b82f6",
+          "#8b5cf6",
+          "#ec4899",
+          "#f59e0b"
+        ]
+      },
+      "chartType": "line"
+    },
+    "refreshInterval": 100
+  },
+  {
+    "id": "1762137923206-hc0uamvqq",
+    "type": "table",
+    "query": {
+      "cube": "vulnerabilities",
+      "baseQuery": "SELECT * FROM table",
+      "parameters": [],
+      "organizationField": "organization_id",
+      "requiredAttributes": []
+    },
+    "title": "New Table",
+    "filters": [],
+    "dataSource": {
+      "id": "default",
+      "name": "Default Data Source",
+      "type": "clickhouse",
+      "connection": {}
+    },
+    "interactions": [],
+    "visualization": {
+      "type": "table",
+      "mapping": {
+        "metrics": [
+          "vulnerabilities.count"
+        ],
+        "dimensions": [
+          "vulnerabilities.organization_id",
+          "vulnerabilities.team_id"
+        ]
+      },
+      "options": {
+        "sortable": false,
+        "filterable": false,
+        "pagination": false
+      },
+      "styling": {}
+    },
+    "refreshInterval": 100
+  },
+  {
+    "id": "1762139049132-jjjro0krc",
+    "type": "chart",
+    "query": {
+      "cube": "assets",
+      "baseQuery": "SELECT * FROM vulnerabilities",
+      "parameters": [],
+      "organizationField": "organization_id",
+      "requiredAttributes": []
+    },
+    "title": "New Gauge",
+    "filters": [],
+    "dataSource": {
+      "id": "default",
+      "name": "Default Data Source",
+      "type": "clickhouse",
+      "connection": {}
+    },
+    "interactions": [],
+    "visualization": {
+      "type": "echarts",
+      "mapping": {
+        "xAxis": "assets.type",
+        "yAxis": [
+          "assets.count"
+        ],
+        "series": "",
+        "metrics": [],
+        "dimensions": []
+      },
+      "options": {
+        "max": 100,
+        "min": 0,
+        "showTitle": true,
+        "showDetail": true,
+        "showLabels": true
+      },
+      "styling": {
+        "colors": [
+          "#3b82f6"
+        ]
+      },
+      "chartType": "gauge"
+    },
+    "refreshInterval": 100
+  }
+]

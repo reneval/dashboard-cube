@@ -1,0 +1,23 @@
+
+> @dashboard/api@1.0.0 dev
+> tsx watch src/index.ts
+
+[1G[0K✓ PostgreSQL connection pool initialized
+╔════════════════════════════════════════════════╗
+║   Dashboard Platform API Server               ║
+╚════════════════════════════════════════════════╝
+✓ Server running on http://localhost:3000
+✓ Environment: development
+✓ CORS Origins: http://localhost:5173
+
+Available endpoints:
+  GET  /health              - Health check
+  POST /api/auth/login      - User login
+  POST /api/embed/token     - Generate embed token
+  GET  /api/dashboards      - List dashboards
+  GET  /api/dashboards/:id  - Get dashboard
+
+→ GET /
+← GET / [31m404[0m 4ms
+→ GET /favicon.ico
+← GET /favicon.ico [31m404[0m 0ms

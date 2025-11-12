@@ -1,0 +1,25 @@
+{
+  "compilerOptions": {
+    "target": "ES2022",
+    "lib": ["ES2022", "DOM", "DOM.Iterable"],
+    "module": "ESNext",
+    "skipLibCheck": true,
+    "strict": true,
+    "esModuleInterop": true,
+    "moduleResolution": "bundler",
+    "resolveJsonModule": true,
+    "isolatedModules": true,
+    "noEmit": true,
+    "jsx": "react-jsx",
+    "baseUrl": ".",
+    "paths": {
+      "@dashboard/core": ["../core/src"],
+      "@dashboard/core/*": ["../core/src/*"],
+      "@dashboard/dashboard-builder": ["../dashboard-builder/src"],
+      "@dashboard/dashboard-builder/*": ["../dashboard-builder/src/*"],
+      "@dashboard/embed-sdk": ["../embed-sdk/src"],
+      "@dashboard/embed-sdk/*": ["../embed-sdk/src/*"]
+    }
+  },
+  "include": ["src", "e2e"]
+}

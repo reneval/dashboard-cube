@@ -1,0 +1,124 @@
+#root {
+  width: 100%;
+  height: 100vh;
+  margin: 0;
+  padding: 0;
+}
+
+.logo {
+  height: 6em;
+  padding: 1.5em;
+  will-change: filter;
+  transition: filter 300ms;
+}
+.logo:hover {
+  filter: drop-shadow(0 0 2em #646cffaa);
+}
+.logo.react:hover {
+  filter: drop-shadow(0 0 2em #61dafbaa);
+}
+
+@keyframes logo-spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  a:nth-of-type(2) .logo {
+    animation: logo-spin infinite 20s linear;
+  }
+}
+
+.card {
+  padding: 2em;
+}
+
+.read-the-docs {
+  color: #888;
+}
+
+/* Dashboard Canvas Styles */
+.widget-wrapper {
+  width: 100%;
+  height: 100%;
+}
+
+/* Drag handle cursor */
+.widget-drag-handle {
+  cursor: move !important;
+}
+
+/* React Grid Layout drag feedback */
+.react-grid-item.react-grid-placeholder {
+  background: rgb(59, 130, 246);
+  opacity: 0.2;
+  transition-duration: 100ms;
+  z-index: 2;
+  -webkit-user-select: none;
+  -moz-user-select: none;
+  -ms-user-select: none;
+  -o-user-select: none;
+  user-select: none;
+}
+
+.react-grid-item.resizing {
+  transition: none;
+  z-index: 100;
+  will-change: width, height;
+}
+
+.react-grid-item.react-draggable-dragging {
+  transition: none;
+  z-index: 100;
+  will-change: transform;
+}
+
+.react-grid-item.dropping {
+  visibility: hidden;
+}
+
+.react-grid-item.react-grid-placeholder {
+  background: rgb(59, 130, 246);
+  opacity: 0.2;
+  transition-duration: 100ms;
+  z-index: 2;
+  border-radius: 8px;
+}
+
+/* Dashboard canvas styling */
+.dashboard-canvas {
+  padding: 16px;
+  min-height: 100%;
+}
+
+/* Grid background for edit mode */
+.grid-edit-mode {
+  background-color: #f9fafb;
+  background-image:
+    /* Vertical lines (12 columns) */
+    repeating-linear-gradient(
+      to right,
+      transparent 0,
+      transparent calc((100% - 11 * 10px) / 12),
+      #e5e7eb calc((100% - 11 * 10px) / 12),
+      #e5e7eb calc((100% - 11 * 10px) / 12 + 1px),
+      transparent calc((100% - 11 * 10px) / 12 + 1px),
+      transparent calc((100% - 11 * 10px) / 12 + 10px)
+    ),
+    /* Horizontal lines (60px rows + 10px margin = 70px) */
+    repeating-linear-gradient(
+      to bottom,
+      transparent 0,
+      transparent 60px,
+      #e5e7eb 60px,
+      #e5e7eb 61px,
+      transparent 61px,
+      transparent 70px
+    );
+  background-position: 0 0, 0 0;
+  border-radius: 4px;
+}

@@ -1,0 +1,205 @@
+
+> @dashboard/dashboard-builder@1.0.0 build
+> tsc -b && vite build
+
+src/adapters/charts/D3SunburstAdapter.ts(144,5): error TS2739: Type 'HierarchyNode<HierarchyNode>' is missing the following properties from type 'HierarchyRectangularNode<HierarchyNode>': x0, y0, x1, y1
+src/adapters/charts/D3SunburstAdapter.ts(151,39): error TS2345: Argument of type 'HierarchyNode<HierarchyNode>' is not assignable to parameter of type 'HierarchyRectangularNode<HierarchyNode>'.
+  Type 'HierarchyNode<HierarchyNode>' is missing the following properties from type 'HierarchyRectangularNode<HierarchyNode>': x0, y0, x1, y1
+src/adapters/charts/D3SunburstAdapter.ts(153,18): error TS2345: Argument of type 'Arc<any, HierarchyRectangularNode<HierarchyNode>>' is not assignable to parameter of type 'string | number | boolean | readonly (string | number)[] | ValueFn<SVGPathElement | BaseType, HierarchyNode<HierarchyNode>, string | ... 3 more ... | null> | null'.
+  Type 'Arc<any, HierarchyRectangularNode<HierarchyNode>>' is not assignable to type 'ValueFn<SVGPathElement | BaseType, HierarchyNode<HierarchyNode>, string | number | boolean | readonly (string | number)[] | null>'.
+    Types of parameters 'd' and 'datum' are incompatible.
+      Type 'HierarchyNode<HierarchyNode>' is missing the following properties from type 'HierarchyRectangularNode<HierarchyNode>': x0, y0, x1, y1
+src/adapters/charts/D3SunburstAdapter.ts(155,54): error TS2345: Argument of type 'HierarchyNode<HierarchyNode>' is not assignable to parameter of type 'HierarchyRectangularNode<HierarchyNode>'.
+  Type 'HierarchyNode<HierarchyNode>' is missing the following properties from type 'HierarchyRectangularNode<HierarchyNode>': x0, y0, x1, y1
+src/adapters/charts/D3SunburstAdapter.ts(180,66): error TS2339: Property 'x1' does not exist on type 'HierarchyNode<HierarchyNode>'.
+src/adapters/charts/D3SunburstAdapter.ts(180,73): error TS2339: Property 'x0' does not exist on type 'HierarchyNode<HierarchyNode>'.
+src/adapters/charts/D3SunburstAdapter.ts(183,26): error TS2339: Property 'x0' does not exist on type 'HierarchyNode<HierarchyNode>'.
+src/adapters/charts/D3SunburstAdapter.ts(183,33): error TS2339: Property 'x1' does not exist on type 'HierarchyNode<HierarchyNode>'.
+src/adapters/charts/D3SunburstAdapter.ts(184,24): error TS2339: Property 'y0' does not exist on type 'HierarchyNode<HierarchyNode>'.
+src/adapters/charts/D3SunburstAdapter.ts(184,31): error TS2339: Property 'y1' does not exist on type 'HierarchyNode<HierarchyNode>'.
+src/adapters/charts/D3SunburstAdapter.ts(199,27): error TS2345: Argument of type 'HierarchyNode<HierarchyNode>' is not assignable to parameter of type 'HierarchyRectangularNode<HierarchyNode>'.
+  Type 'HierarchyNode<HierarchyNode>' is missing the following properties from type 'HierarchyRectangularNode<HierarchyNode>': x0, y0, x1, y1
+src/adapters/charts/D3SunburstAdapter.ts(211,63): error TS2345: Argument of type 'HierarchyNode<HierarchyNode>' is not assignable to parameter of type 'HierarchyRectangularNode<HierarchyNode>'.
+  Type 'HierarchyNode<HierarchyNode>' is missing the following properties from type 'HierarchyRectangularNode<HierarchyNode>': x0, y0, x1, y1
+src/adapters/charts/D3SunburstAdapter.ts(248,23): error TS2769: No overload matches this call.
+  Overload 1 of 3, '(name: string, factory: null): Transition<BaseType, unknown, SVGGElement, unknown>', gave the following error.
+    Argument of type '(d: any) => (t: number) => string | null' is not assignable to parameter of type 'null'.
+  Overload 2 of 3, '(name: string, factory: ValueFn<BaseType, unknown, (this: BaseType, t: number) => string>): Transition<BaseType, unknown, SVGGElement, unknown>', gave the following error.
+    Argument of type '(d: any) => (t: number) => string | null' is not assignable to parameter of type 'ValueFn<BaseType, unknown, (this: BaseType, t: number) => string>'.
+      Call signature return types '(t: number) => string | null' and '(this: BaseType, t: number) => string' are incompatible.
+        Type 'string | null' is not assignable to type 'string'.
+          Type 'null' is not assignable to type 'string'.
+src/components/config/auto/GeneratedConfigFields.tsx(165,11): error TS2322: Type 'number | undefined' is not assignable to type 'number'.
+  Type 'undefined' is not assignable to type 'number'.
+src/components/config/auto/GeneratedConfigFields.tsx(179,11): error TS2322: Type '{ key: string; label: string; value: string; onChange: (v: ChangeEvent<HTMLInputElement>) => void; placeholder: string | undefined; }' is not assignable to type 'IntrinsicAttributes & InputProps & RefAttributes<HTMLInputElement>'.
+  Property 'label' does not exist on type 'IntrinsicAttributes & InputProps & RefAttributes<HTMLInputElement>'.
+src/components/config/auto/GeneratedConfigFields.tsx(192,11): error TS2322: Type '{ key: string; label: string; value: any; onChange: (v: string | number) => void; options: { label: string; value: string; }[]; placeholder: string | undefined; }' is not assignable to type 'IntrinsicAttributes & SelectProps'.
+  Property 'label' does not exist on type 'IntrinsicAttributes & SelectProps'.
+src/components/config/ConfigForm.tsx(52,5): error TS2719: Type 'import("/Users/stishenko/dev/jappware/dashboard-ui/node_modules/react-hook-form/dist/types/resolvers").Resolver<{ id: string; type: "filter" | "chart" | "table" | "metric"; title: string; dataSource: { id: string; name: string; type: "clickhouse" | "postgres" | "api"; connection: { table?: string | undefined; host?:...' is not assignable to type 'import("/Users/stishenko/dev/jappware/dashboard-ui/node_modules/react-hook-form/dist/types/resolvers").Resolver<{ id: string; type: "filter" | "chart" | "table" | "metric"; title: string; dataSource: { id: string; name: string; type: "clickhouse" | "postgres" | "api"; connection: { table?: string | undefined; host?:...'. Two different types with this name exist, but they are unrelated.
+  Types of parameters 'options' and 'options' are incompatible.
+    Type 'import("/Users/stishenko/dev/jappware/dashboard-ui/node_modules/react-hook-form/dist/types/resolvers").ResolverOptions<{ id: string; type: "filter" | "chart" | "table" | "metric"; title: string; dataSource: { id: string; name: string; type: "clickhouse" | "postgres" | "api"; connection: { table?: string | undefined;...' is not assignable to type 'import("/Users/stishenko/dev/jappware/dashboard-ui/node_modules/react-hook-form/dist/types/resolvers").ResolverOptions<{ id: string; type: "filter" | "chart" | "table" | "metric"; title: string; dataSource: { id: string; name: string; type: "clickhouse" | "postgres" | "api"; connection: { table?: string | undefined;...'. Two different types with this name exist, but they are unrelated.
+      Type 'string[] | undefined' is not assignable to type 'string[]'.
+        Type 'undefined' is not assignable to type 'string[]'.
+src/components/config/ConfigForm.tsx(142,22): error TS2345: Argument of type '(data: WidgetConfigFormData) => void' is not assignable to parameter of type 'SubmitHandler<TFieldValues>'.
+  Types of parameters 'data' and 'data' are incompatible.
+    Type 'TFieldValues' is not assignable to type '{ id: string; type: "filter" | "chart" | "table" | "metric"; title: string; dataSource: { id: string; name: string; type: "clickhouse" | "postgres" | "api"; connection: { table?: string | undefined; host?: string | undefined; port?: number | undefined; database?: string | undefined; endpoint?: string | undefined; };...'.
+      Type 'FieldValues' is missing the following properties from type '{ id: string; type: "filter" | "chart" | "table" | "metric"; title: string; dataSource: { id: string; name: string; type: "clickhouse" | "postgres" | "api"; connection: { table?: string | undefined; host?: string | undefined; port?: number | undefined; database?: string | undefined; endpoint?: string | undefined; };...': id, type, title, dataSource, and 4 more.
+src/components/config/ConfigForm.tsx(183,36): error TS2345: Argument of type '(data: WidgetConfigFormData) => void' is not assignable to parameter of type 'SubmitHandler<TFieldValues>'.
+  Types of parameters 'data' and 'data' are incompatible.
+    Type 'TFieldValues' is not assignable to type '{ id: string; type: "filter" | "chart" | "table" | "metric"; title: string; dataSource: { id: string; name: string; type: "clickhouse" | "postgres" | "api"; connection: { table?: string | undefined; host?: string | undefined; port?: number | undefined; database?: string | undefined; endpoint?: string | undefined; };...'.
+      Type 'FieldValues' is missing the following properties from type '{ id: string; type: "filter" | "chart" | "table" | "metric"; title: string; dataSource: { id: string; name: string; type: "clickhouse" | "postgres" | "api"; connection: { table?: string | undefined; host?: string | undefined; port?: number | undefined; database?: string | undefined; endpoint?: string | undefined; };...': id, type, title, dataSource, and 4 more.
+src/components/config/ConfigForm.tsx(208,34): error TS2322: Type '{ id: string; type: "filter" | "chart" | "table" | "metric"; title: string; dataSource: { id: string; name: string; type: "clickhouse" | "postgres" | "api"; connection: { table?: string | undefined; host?: string | undefined; port?: number | undefined; database?: string | undefined; endpoint?: string | undefined; };...' is not assignable to type 'Partial<Widget>'.
+  The types of 'query.parameters' are incompatible between these types.
+    Type '{ name: string; type: "string" | "number" | "boolean" | "date" | "array"; required: boolean; value?: any; defaultValue?: any; }[]' is not assignable to type 'QueryParameter[]'.
+      Type '{ name: string; type: "string" | "number" | "boolean" | "date" | "array"; required: boolean; value?: any; defaultValue?: any; }' is not assignable to type 'QueryParameter'.
+        Property 'value' is optional in type '{ name: string; type: "string" | "number" | "boolean" | "date" | "array"; required: boolean; value?: any; defaultValue?: any; }' but required in type 'QueryParameter'.
+src/components/config/generator/FieldGenerator.tsx(52,13): error TS2322: Type '{ type: "email" | "text" | "url"; placeholder: string | undefined; description: string | undefined; name: string; label: string; required: boolean | undefined; disabled: boolean | undefined; }' is not assignable to type 'IntrinsicAttributes & FormInputProps'.
+  Property 'description' does not exist on type 'IntrinsicAttributes & FormInputProps'.
+src/components/config/generator/FieldGenerator.tsx(62,13): error TS2322: Type '{ type: "number"; placeholder: string | undefined; description: string | undefined; min: number | undefined; max: number | undefined; step: number | undefined; name: string; label: string; required: boolean | undefined; disabled: boolean | undefined; }' is not assignable to type 'IntrinsicAttributes & FormInputProps'.
+  Property 'description' does not exist on type 'IntrinsicAttributes & FormInputProps'.
+src/components/config/generator/FieldGenerator.tsx(73,13): error TS2322: Type 'SelectOption[]' is not assignable to type 'FormSelectOption[]'.
+  Type 'SelectOption' is not assignable to type 'FormSelectOption'.
+    Types of property 'value' are incompatible.
+      Type 'string | number' is not assignable to type 'string'.
+        Type 'number' is not assignable to type 'string'.
+src/components/config/generator/FieldGenerator.tsx(91,13): error TS2322: Type '{ description: string | undefined; name: string; label: string; required: boolean | undefined; disabled: boolean | undefined; }' is not assignable to type 'IntrinsicAttributes & FormColorPickerProps'.
+  Property 'description' does not exist on type 'IntrinsicAttributes & FormColorPickerProps'.
+src/components/config/sections/FiltersConfigSection.tsx(162,23): error TS2322: Type '"date"' is not assignable to type '"number" | "email" | "password" | "text" | "url" | undefined'.
+src/components/config/sections/index.ts(7,35): error TS2724: '"./BasicConfigSection"' has no exported member named 'BasicConfigSectionProps'. Did you mean 'BasicConfigSection'?
+src/components/config/sections/index.ts(8,43): error TS2724: '"./VisualizationConfigSection"' has no exported member named 'VisualizationConfigSectionProps'. Did you mean 'VisualizationConfigSection'?
+src/components/config/sections/index.ts(9,40): error TS2724: '"./DataSourceConfigSection"' has no exported member named 'DataSourceConfigSectionProps'. Did you mean 'DataSourceConfigSection'?
+src/components/config/sections/index.ts(10,37): error TS2724: '"./FiltersConfigSection"' has no exported member named 'FiltersConfigSectionProps'. Did you mean 'FiltersConfigSection'?
+src/components/config/sections/index.ts(11,42): error TS2724: '"./InteractionsConfigSection"' has no exported member named 'InteractionsConfigSectionProps'. Did you mean 'InteractionsConfigSection'?
+src/components/config/sections/index.ts(12,37): error TS2724: '"./StylingConfigSection"' has no exported member named 'StylingConfigSectionProps'. Did you mean 'StylingConfigSection'?
+src/components/config/sections/index.ts(13,38): error TS2724: '"./AdvancedConfigSection"' has no exported member named 'AdvancedConfigSectionProps'. Did you mean 'AdvancedConfigSection'?
+src/components/config/shared/ColorPicker.tsx(58,46): error TS2339: Property 'color' does not exist on type 'never'.
+src/components/config/shared/ColorPicker.tsx(59,45): error TS2339: Property 'name' does not exist on type 'never'.
+src/components/config/shared/FormField.tsx(75,15): error TS2698: Spread types may only be created from object types.
+src/components/config/shared/FormField.tsx(76,19): error TS18046: 'child.props' is of type 'unknown'.
+src/components/config/shared/FormField.tsx(77,37): error TS18046: 'child.props' is of type 'unknown'.
+src/components/config/useValidation.ts(3,53): error TS2305: Module '"./validation/validators"' has no exported member 'ValidationResult'.
+src/components/config/WidgetPreview.tsx(244,9): error TS2345: Argument of type 'VisualizationConfig | undefined' is not assignable to parameter of type 'VisualizationConfig'.
+  Type 'undefined' is not assignable to type 'VisualizationConfig'.
+src/components/error/ErrorBoundary.test.tsx(18,3): error TS2304: Cannot find name 'beforeAll'.
+src/components/error/ErrorBoundary.test.tsx(22,3): error TS2304: Cannot find name 'afterAll'.
+src/components/error/ErrorBoundary.test.tsx(153,3): error TS2304: Cannot find name 'beforeAll'.
+src/components/error/ErrorBoundary.test.tsx(157,3): error TS2304: Cannot find name 'afterAll'.
+src/components/filters/FilterBuilder.test.tsx(35,9): error TS2322: Type '{ availableFields: ({ name: string; type: "string"; label: string; } | { name: string; type: "number"; label: string; } | { name: string; type: "date"; label: string; })[]; existingFilters: Filter[]; onApply: Mock<...>; }' is not assignable to type 'IntrinsicAttributes & FilterBuilderProps'.
+  Property 'existingFilters' does not exist on type 'IntrinsicAttributes & FilterBuilderProps'.
+src/components/filters/FilterBuilder.test.tsx(48,9): error TS2322: Type '{ availableFields: ({ name: string; type: "string"; label: string; } | { name: string; type: "number"; label: string; } | { name: string; type: "date"; label: string; })[]; existingFilters: never[]; onApply: Mock<...>; }' is not assignable to type 'IntrinsicAttributes & FilterBuilderProps'.
+  Property 'existingFilters' does not exist on type 'IntrinsicAttributes & FilterBuilderProps'.
+src/components/filters/FilterBuilder.test.tsx(62,9): error TS2322: Type '{ availableFields: ({ name: string; type: "string"; label: string; } | { name: string; type: "number"; label: string; } | { name: string; type: "date"; label: string; })[]; existingFilters: never[]; onApply: Mock<...>; }' is not assignable to type 'IntrinsicAttributes & FilterBuilderProps'.
+  Property 'existingFilters' does not exist on type 'IntrinsicAttributes & FilterBuilderProps'.
+src/components/filters/FilterBuilder.test.tsx(81,9): error TS2322: Type '{ availableFields: ({ name: string; type: "string"; label: string; } | { name: string; type: "number"; label: string; } | { name: string; type: "date"; label: string; })[]; existingFilters: Filter[]; onApply: Mock<...>; }' is not assignable to type 'IntrinsicAttributes & FilterBuilderProps'.
+  Property 'existingFilters' does not exist on type 'IntrinsicAttributes & FilterBuilderProps'.
+src/components/filters/FilterBuilder.test.tsx(99,9): error TS2322: Type '{ availableFields: ({ name: string; type: "string"; label: string; } | { name: string; type: "number"; label: string; } | { name: string; type: "date"; label: string; })[]; existingFilters: Filter[]; onApply: Mock<...>; }' is not assignable to type 'IntrinsicAttributes & FilterBuilderProps'.
+  Property 'existingFilters' does not exist on type 'IntrinsicAttributes & FilterBuilderProps'.
+src/components/filters/FilterBuilder.test.tsx(123,9): error TS2322: Type '{ availableFields: ({ name: string; type: "string"; label: string; } | { name: string; type: "number"; label: string; } | { name: string; type: "date"; label: string; })[]; existingFilters: { id: string; field: string; operator: FilterOperator; value: string; dataType: string; }[]; onApply: Mock<...>; }' is not assignable to type 'IntrinsicAttributes & FilterBuilderProps'.
+  Property 'existingFilters' does not exist on type 'IntrinsicAttributes & FilterBuilderProps'.
+src/components/filters/FilterBuilder.test.tsx(150,9): error TS2322: Type '{ availableFields: ({ name: string; type: "string"; label: string; } | { name: string; type: "number"; label: string; } | { name: string; type: "date"; label: string; })[]; existingFilters: never[]; onApply: Mock<...>; }' is not assignable to type 'IntrinsicAttributes & FilterBuilderProps'.
+  Property 'existingFilters' does not exist on type 'IntrinsicAttributes & FilterBuilderProps'.
+src/components/filters/FilterBuilder.test.tsx(177,9): error TS2322: Type '{ availableFields: ({ name: string; type: "string"; label: string; } | { name: string; type: "number"; label: string; } | { name: string; type: "date"; label: string; })[]; existingFilters: Filter[]; onApply: Mock<...>; }' is not assignable to type 'IntrinsicAttributes & FilterBuilderProps'.
+  Property 'existingFilters' does not exist on type 'IntrinsicAttributes & FilterBuilderProps'.
+src/components/filters/FilterBuilder.test.tsx(208,9): error TS2322: Type '{ availableFields: ({ name: string; type: "string"; label: string; } | { name: string; type: "number"; label: string; } | { name: string; type: "date"; label: string; })[]; existingFilters: Filter[]; onApply: Mock<...>; }' is not assignable to type 'IntrinsicAttributes & FilterBuilderProps'.
+  Property 'existingFilters' does not exist on type 'IntrinsicAttributes & FilterBuilderProps'.
+src/components/filters/FilterBuilder.test.tsx(231,9): error TS2322: Type '{ availableFields: ({ name: string; type: "string"; label: string; } | { name: string; type: "number"; label: string; } | { name: string; type: "date"; label: string; })[]; existingFilters: Filter[]; onApply: Mock<...>; }' is not assignable to type 'IntrinsicAttributes & FilterBuilderProps'.
+  Property 'existingFilters' does not exist on type 'IntrinsicAttributes & FilterBuilderProps'.
+src/components/filters/FilterBuilder.test.tsx(252,9): error TS2322: Type '{ availableFields: ({ name: string; type: "string"; label: string; } | { name: string; type: "number"; label: string; } | { name: string; type: "date"; label: string; })[]; existingFilters: Filter[]; onApply: Mock<...>; showClearAll: true; }' is not assignable to type 'IntrinsicAttributes & FilterBuilderProps'.
+  Property 'existingFilters' does not exist on type 'IntrinsicAttributes & FilterBuilderProps'.
+src/components/filters/FilterBuilder.test.tsx(272,9): error TS2322: Type '{ availableFields: ({ name: string; type: "string"; label: string; } | { name: string; type: "number"; label: string; } | { name: string; type: "date"; label: string; })[]; existingFilters: Filter[]; onApply: Mock<...>; onSavePreset: Mock<...>; }' is not assignable to type 'IntrinsicAttributes & FilterBuilderProps'.
+  Property 'existingFilters' does not exist on type 'IntrinsicAttributes & FilterBuilderProps'.
+src/components/widgets/DataTable.test.tsx(34,45): error TS2739: Type '{ id: string; name: string; severity: string; status: string; }[]' is missing the following properties from type 'TableData': rows, columns, totalRows, page, pageSize
+src/components/widgets/DataTable.test.tsx(43,45): error TS2739: Type '{ id: string; name: string; severity: string; status: string; }[]' is missing the following properties from type 'TableData': rows, columns, totalRows, page, pageSize
+src/components/widgets/DataTable.test.tsx(52,45): error TS2739: Type 'never[]' is missing the following properties from type 'TableData': rows, columns, totalRows, page, pageSize
+src/components/widgets/DataTable.test.tsx(59,40): error TS2739: Type '{ id: string; name: string; severity: string; status: string; }[]' is missing the following properties from type 'TableData': rows, columns, totalRows, page, pageSize
+src/components/widgets/DataTable.test.tsx(68,45): error TS2739: Type '{ id: string; name: string; severity: string; status: string; }[]' is missing the following properties from type 'TableData': rows, columns, totalRows, page, pageSize
+src/components/widgets/DataTable.test.tsx(81,45): error TS2739: Type '{ id: string; name: string; severity: string; status: string; }[]' is missing the following properties from type 'TableData': rows, columns, totalRows, page, pageSize
+src/components/widgets/DataTable.test.tsx(100,9): error TS2739: Type '{ id: string; name: string; severity: string; status: string; }[]' is missing the following properties from type 'TableData': rows, columns, totalRows, page, pageSize
+src/components/widgets/DataTable.test.tsx(116,9): error TS2739: Type '{ id: string; name: string; severity: string; status: string; }[]' is missing the following properties from type 'TableData': rows, columns, totalRows, page, pageSize
+src/components/widgets/DataTable.test.tsx(134,9): error TS2739: Type '{ id: string; name: string; severity: string; status: string; }[]' is missing the following properties from type 'TableData': rows, columns, totalRows, page, pageSize
+src/components/widgets/DataTable.test.tsx(148,45): error TS2739: Type 'never[]' is missing the following properties from type 'TableData': rows, columns, totalRows, page, pageSize
+src/components/widgets/DataTable.test.tsx(156,45): error TS2739: Type 'never[]' is missing the following properties from type 'TableData': rows, columns, totalRows, page, pageSize
+src/components/widgets/DataTable.test.tsx(163,40): error TS2739: Type '{ id: string; name: string; severity: string; status: string; }[]' is missing the following properties from type 'TableData': rows, columns, totalRows, page, pageSize
+src/components/widgets/DataTable.test.tsx(182,47): error TS2739: Type '{ id: string; name: string; severity: string; status: string; }[]' is missing the following properties from type 'TableData': rows, columns, totalRows, page, pageSize
+src/components/widgets/WidgetEngine.tsx(142,41): error TS2339: Property 'dataSourceId' does not exist on type '{}'.
+src/components/widgets/WidgetEngine.tsx(146,24): error TS18046: 'evt.payload' is of type 'unknown'.
+src/components/widgets/WidgetEngine.tsx(147,20): error TS18046: 'evt.payload' is of type 'unknown'.
+src/data/DataProviderRegistry.ts(95,60): error TS18048: 'widget.refreshInterval' is possibly 'undefined'.
+src/index.ts(21,1): error TS2308: Module './types' has already exported a member named 'EventBusManager'. Consider explicitly re-exporting to resolve the ambiguity.
+src/index.ts(21,1): error TS2308: Module './types' has already exported a member named 'InteractionRegistry'. Consider explicitly re-exporting to resolve the ambiguity.
+src/index.ts(21,1): error TS2308: Module './types' has already exported a member named 'ScopedEventBus'. Consider explicitly re-exporting to resolve the ambiguity.
+src/index.ts(70,1): error TS2308: Module './engine' has already exported a member named 'WidgetRendererProps'. Consider explicitly re-exporting to resolve the ambiguity.
+src/index.ts(70,1): error TS2308: Module './engine' has already exported a member named 'WidgetRuntimeContext'. Consider explicitly re-exporting to resolve the ambiguity.
+src/index.ts(70,1): error TS2308: Module './plugins' has already exported a member named 'WidgetPlugin'. Consider explicitly re-exporting to resolve the ambiguity.
+src/index.ts(70,1): error TS2308: Module './plugins' has already exported a member named 'WidgetRenderer'. Consider explicitly re-exporting to resolve the ambiguity.
+src/index.ts(70,1): error TS2308: Module './types' has already exported a member named 'DataProvider'. Consider explicitly re-exporting to resolve the ambiguity.
+src/index.ts(70,1): error TS2308: Module './types' has already exported a member named 'DatasetSchema'. Consider explicitly re-exporting to resolve the ambiguity.
+src/index.ts(70,1): error TS2308: Module './types' has already exported a member named 'WidgetEvent'. Consider explicitly re-exporting to resolve the ambiguity.
+src/interactions/handlers.ts(56,26): error TS2339: Property 'dashboardId' does not exist on type 'InteractionContext'.
+src/interactions/handlers.ts(104,26): error TS2339: Property 'dashboardId' does not exist on type 'InteractionContext'.
+src/interactions/handlers.ts(145,26): error TS2339: Property 'dashboardId' does not exist on type 'InteractionContext'.
+src/interactions/handlers.ts(205,15): error TS1361: 'FilterOperator' cannot be used as a value because it was imported using 'import type'.
+src/interactions/handlers.ts(215,26): error TS2339: Property 'dashboardId' does not exist on type 'InteractionContext'.
+src/interactions/handlers.ts(246,26): error TS2339: Property 'dashboardId' does not exist on type 'InteractionContext'.
+src/monitoring/PerformanceMonitor.ts(144,56): error TS18048: 'filter.since' is possibly 'undefined'.
+src/services/MockDataGenerator.ts(195,7): error TS2353: Object literal may only specify known properties, and 'error' does not exist in type 'QueryResult'.
+src/services/MockDataGenerator.ts(225,7): error TS2353: Object literal may only specify known properties, and 'error' does not exist in type 'QueryResult'.
+src/services/MockDataGenerator.ts(261,7): error TS2353: Object literal may only specify known properties, and 'error' does not exist in type 'QueryResult'.
+src/services/MockDataGenerator.ts(291,7): error TS2353: Object literal may only specify known properties, and 'error' does not exist in type 'QueryResult'.
+src/services/MockDataGenerator.ts(305,7): error TS2353: Object literal may only specify known properties, and 'error' does not exist in type 'QueryResult'.
+src/services/MockDataGenerator.ts(338,17): error TS2322: Type 'string' is not assignable to type 'Column'.
+src/services/MockDataGenerator.ts(338,23): error TS2322: Type 'string' is not assignable to type 'Column'.
+src/services/MockDataGenerator.ts(338,38): error TS2322: Type 'string' is not assignable to type 'Column'.
+src/services/MockDataGenerator.ts(362,17): error TS2322: Type 'string' is not assignable to type 'Column'.
+src/services/MockDataGenerator.ts(362,29): error TS2322: Type 'string' is not assignable to type 'Column'.
+src/services/MockDataGenerator.ts(362,46): error TS2322: Type 'string' is not assignable to type 'Column'.
+src/services/MockDataGenerator.ts(362,56): error TS2322: Type 'string' is not assignable to type 'Column'.
+src/services/MockDataGenerator.ts(382,17): error TS2322: Type 'string' is not assignable to type 'Column'.
+src/services/MockDataGenerator.ts(382,23): error TS2322: Type 'string' is not assignable to type 'Column'.
+src/services/MockDataGenerator.ts(382,31): error TS2322: Type 'string' is not assignable to type 'Column'.
+src/services/MockDataGenerator.ts(382,40): error TS2322: Type 'string' is not assignable to type 'Column'.
+src/services/MockDataGenerator.ts(382,52): error TS2322: Type 'string' is not assignable to type 'Column'.
+src/services/templateService.test.ts(29,13): error TS2353: Object literal may only specify known properties, and 'name' does not exist in type 'DataMapping'.
+src/services/templateService.test.ts(34,13): error TS2353: Object literal may only specify known properties, and 'theme' does not exist in type 'VisualizationStyle'.
+src/services/templateService.test.ts(52,32): error TS2561: Object literal may only specify known properties, but 'action' does not exist in type 'Permission'. Did you mean to write 'actions'?
+src/services/templateService.test.ts(137,47): error TS2339: Property 'getTemplatesByCategory' does not exist on type 'TemplateService'.
+src/services/templateService.test.ts(140,36): error TS7006: Parameter 't' implicitly has an 'any' type.
+src/services/templateService.test.ts(158,43): error TS2339: Property 'searchTemplates' does not exist on type 'TemplateService'.
+src/services/templateService.test.ts(161,32): error TS7006: Parameter 't' implicitly has an 'any' type.
+src/services/templateService.ts(284,9): error TS2353: Object literal may only specify known properties, and 'scope' does not exist in type 'DataScope'.
+src/services/widgets/defaultRegistry.tsx(55,45): error TS2345: Argument of type 'RefObject<HTMLDivElement | null>' is not assignable to parameter of type 'RefObject<HTMLDivElement>'.
+  Type 'HTMLDivElement | null' is not assignable to type 'HTMLDivElement'.
+    Type 'null' is not assignable to type 'HTMLDivElement'.
+src/stores/dashboardStore.test.ts(18,27): error TS2551: Property 'dashboard' does not exist on type 'DashboardState'. Did you mean 'dashboards'?
+src/stores/dashboardStore.test.ts(40,9): error TS2353: Object literal may only specify known properties, and 'allowedUsers' does not exist in type 'ShareSettings'.
+src/stores/dashboardStore.test.ts(45,9): error TS2353: Object literal may only specify known properties, and 'allowedDomains' does not exist in type 'EmbedSettings'.
+src/stores/dashboardStore.test.ts(51,22): error TS2551: Property 'setDashboard' does not exist on type 'DashboardState'. Did you mean 'saveDashboard'?
+src/stores/dashboardStore.test.ts(54,27): error TS2551: Property 'dashboard' does not exist on type 'DashboardState'. Did you mean 'dashboards'?
+src/stores/dashboardStore.test.ts(66,9): error TS2322: Type '"cube"' is not assignable to type '"clickhouse" | "postgres" | "api"'.
+src/stores/dashboardStore.test.ts(86,11): error TS2353: Object literal may only specify known properties, and 'theme' does not exist in type 'VisualizationStyle'.
+src/stores/dashboardStore.test.ts(110,9): error TS2322: Type '"cube"' is not assignable to type '"clickhouse" | "postgres" | "api"'.
+src/stores/dashboardStore.test.ts(129,11): error TS2353: Object literal may only specify known properties, and 'theme' does not exist in type 'VisualizationStyle'.
+src/stores/dashboardStore.test.ts(158,9): error TS2322: Type '"cube"' is not assignable to type '"clickhouse" | "postgres" | "api"'.
+src/stores/dashboardStore.test.ts(177,11): error TS2353: Object literal may only specify known properties, and 'theme' does not exist in type 'VisualizationStyle'.
+src/stores/dashboardStore.test.ts(226,22): error TS2551: Property 'setGlobalFilters' does not exist on type 'DashboardState'. Did you mean 'globalFilters'?
+src/stores/dashboardStore.test.ts(241,9): error TS2322: Type '"cube"' is not assignable to type '"clickhouse" | "postgres" | "api"'.
+src/stores/dashboardStore.test.ts(260,11): error TS2353: Object literal may only specify known properties, and 'theme' does not exist in type 'VisualizationStyle'.
+src/stores/dashboardStore.test.ts(274,22): error TS2339: Property 'markSaved' does not exist on type 'DashboardState'.
+src/stores/dashboardStore.test.ts(288,9): error TS2322: Type '"cube"' is not assignable to type '"clickhouse" | "postgres" | "api"'.
+src/stores/dashboardStore.test.ts(307,11): error TS2353: Object literal may only specify known properties, and 'theme' does not exist in type 'VisualizationStyle'.
+src/stores/dashboardStore.test.ts(324,27): error TS2551: Property 'dashboard' does not exist on type 'DashboardState'. Did you mean 'dashboards'?
+src/stores/dashboardStore.test.ts(336,22): error TS2551: Property 'setEditing' does not exist on type 'DashboardState'. Did you mean 'setIsEditing'?
+src/stores/dashboardStore.test.ts(342,22): error TS2551: Property 'setEditing' does not exist on type 'DashboardState'. Did you mean 'setIsEditing'?
+src/stores/dashboardStore.ts(281,15): error TS2345: Argument of type '{ widgets: Widget[]; layout: LayoutConfig[]; globalFilters: Filter[]; }' is not assignable to parameter of type 'Partial<Dashboard>'.
+  Types of property 'globalFilters' are incompatible.
+    Type 'Filter[]' is not assignable to type 'GlobalFilter[]'.
+      Property 'appliedToWidgets' is missing in type 'Filter' but required in type 'GlobalFilter'.
+src/stores/dataContextStore.ts(50,13): error TS2353: Object literal may only specify known properties, and 'scope' does not exist in type 'DataScope'.
+src/utils/focusTrap.ts(157,17): error TS2322: Type 'undefined' is not assignable to type '() => void'.
+npm error Lifecycle script `build` failed with error:
+npm error code 1
+npm error path /Users/stishenko/dev/jappware/dashboard-ui/packages/dashboard-builder
+npm error workspace @dashboard/dashboard-builder@1.0.0
+npm error location /Users/stishenko/dev/jappware/dashboard-ui/packages/dashboard-builder
+npm error command failed
+npm error command sh -c tsc -b && vite build

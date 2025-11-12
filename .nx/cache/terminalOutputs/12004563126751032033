@@ -1,0 +1,28 @@
+
+> @dashboard/api@1.0.0 dev
+> tsx watch src/index.ts
+
+[1G[0K✓ PostgreSQL connection pool initialized
+node:events:496
+      throw er; // Unhandled 'error' event
+      ^
+
+Error: listen EADDRINUSE: address already in use :::3000
+[90m    at Server.setupListenHandle [as _listen2] (node:net:1939:16)[39m
+[90m    at listenInCluster (node:net:1996:12)[39m
+[90m    at Server.listen (node:net:2101:7)[39m
+    at <anonymous> [90m(/Users/stishenko/dev/jappware/dashboard-ui/packages/api/[39msrc/index.ts:67:8[90m)[39m
+[90m    at ModuleJob.run (node:internal/modules/esm/module_job:274:25)[39m
+[90m    at async onImport.tracePromise.__proto__ (node:internal/modules/esm/loader:644:26)[39m
+[90m    at async asyncRunEntryPointWithESMLoader (node:internal/modules/run_main:117:5)[39m
+Emitted 'error' event on Server instance at:
+[90m    at emitErrorNT (node:net:1975:8)[39m
+[90m    at process.processTicksAndRejections (node:internal/process/task_queues:90:21)[39m {
+  code: [32m'EADDRINUSE'[39m,
+  errno: [33m-48[39m,
+  syscall: [32m'listen'[39m,
+  address: [32m'::'[39m,
+  port: [33m3000[39m
+}
+
+Node.js v22.16.0

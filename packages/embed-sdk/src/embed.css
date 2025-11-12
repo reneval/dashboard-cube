@@ -1,0 +1,47 @@
+/**
+ * Styles for embed viewer
+ * Imports Tailwind CSS and base styles
+ */
+
+@import '@dashboard/dashboard-builder/index.css';
+
+/* Embed-specific overrides */
+body {
+  margin: 0;
+  padding: 0;
+  overflow: hidden;
+}
+
+#root {
+  width: 100vw;
+  height: 100vh;
+  overflow: auto;
+}
+
+/* Hide scrollbar for embed viewer */
+.embed-viewer::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+.embed-viewer::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+.embed-viewer::-webkit-scrollbar-thumb {
+  background: rgba(0, 0, 0, 0.2);
+  border-radius: 4px;
+}
+
+.embed-viewer::-webkit-scrollbar-thumb:hover {
+  background: rgba(0, 0, 0, 0.3);
+}
+
+/* Dark mode scrollbar */
+.dark .embed-viewer::-webkit-scrollbar-thumb {
+  background: rgba(255, 255, 255, 0.2);
+}
+
+.dark .embed-viewer::-webkit-scrollbar-thumb:hover {
+  background: rgba(255, 255, 255, 0.3);
+}

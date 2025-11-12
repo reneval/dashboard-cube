@@ -1,0 +1,54 @@
+{
+  "run": {
+    "command": "nx run-many -t build --all",
+    "startTime": "2025-11-03T11:08:09.225Z",
+    "endTime": "2025-11-03T11:08:13.560Z",
+    "inner": false
+  },
+  "tasks": [
+    {
+      "taskId": "vulnerability-dashboard-platform:build",
+      "target": "build",
+      "projectName": "vulnerability-dashboard-platform",
+      "hash": "17424231403252669467",
+      "startTime": "2025-11-03T11:08:09.268Z",
+      "endTime": "2025-11-03T11:08:09.476Z",
+      "params": "",
+      "cacheStatus": "cache-miss",
+      "status": 1
+    },
+    {
+      "taskId": "@dashboard/core:build",
+      "target": "build",
+      "projectName": "@dashboard/core",
+      "hash": "10289498437968688137",
+      "startTime": "2025-11-03T11:08:09.268Z",
+      "endTime": "2025-11-03T11:08:10.252Z",
+      "params": "",
+      "cacheStatus": "cache-miss",
+      "status": 0
+    },
+    {
+      "taskId": "@dashboard/data-layer:build",
+      "target": "build",
+      "projectName": "@dashboard/data-layer",
+      "hash": "14701996182204942044",
+      "startTime": "2025-11-03T11:08:10.254Z",
+      "endTime": "2025-11-03T11:08:11.766Z",
+      "params": "",
+      "cacheStatus": "cache-miss",
+      "status": 1
+    },
+    {
+      "taskId": "@dashboard/dashboard-builder:build",
+      "target": "build",
+      "projectName": "@dashboard/dashboard-builder",
+      "hash": "2361499987739593410",
+      "startTime": "2025-11-03T11:08:10.254Z",
+      "endTime": "2025-11-03T11:08:13.560Z",
+      "params": "",
+      "cacheStatus": "cache-miss",
+      "status": 1
+    }
+  ]
+}

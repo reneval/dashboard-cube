@@ -1,0 +1,12 @@
+
+> @dashboard/data-layer@1.0.0 build
+> tsc
+
+tsconfig.json(12,5): error TS6310: Referenced project '/Users/stishenko/dev/jappware/dashboard-ui/packages/core' may not disable emit.
+npm error Lifecycle script `build` failed with error:
+npm error code 2
+npm error path /Users/stishenko/dev/jappware/dashboard-ui/packages/data-layer
+npm error workspace @dashboard/data-layer@1.0.0
+npm error location /Users/stishenko/dev/jappware/dashboard-ui/packages/data-layer
+npm error command failed
+npm error command sh -c tsc

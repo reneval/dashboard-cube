@@ -1,0 +1,35 @@
+{
+  "compilerOptions": {
+    "target": "ES2022",
+    "lib": ["ES2022", "DOM", "DOM.Iterable"],
+    "module": "ESNext",
+    "skipLibCheck": true,
+    "strict": true,
+    "esModuleInterop": true,
+    "moduleResolution": "bundler",
+    "resolveJsonModule": true,
+    "isolatedModules": true,
+    "noEmit": true,
+    "jsx": "react-jsx",
+    "baseUrl": ".",
+    "paths": {
+      "@dashboard/core": ["./packages/core/src"],
+      "@dashboard/core/*": ["./packages/core/src/*"],
+      "@dashboard/data-layer": ["./packages/data-layer/src"],
+      "@dashboard/data-layer/*": ["./packages/data-layer/src/*"],
+      "@dashboard/dashboard-builder": ["./packages/dashboard-builder/src"],
+      "@dashboard/dashboard-builder/*": ["./packages/dashboard-builder/src/*"],
+      "@dashboard/embed-sdk": ["./packages/embed-sdk/src"],
+      "@dashboard/embed-sdk/*": ["./packages/embed-sdk/src/*"],
+      "@dashboard/api": ["./packages/api/src"],
+      "@dashboard/api/*": ["./packages/api/src/*"]
+    }
+  },
+  "references": [
+    { "path": "./packages/core" },
+    { "path": "./packages/data-layer" },
+    { "path": "./packages/dashboard-builder" },
+    { "path": "./packages/embed-sdk" },
+    { "path": "./packages/api" }
+  ]
+}
